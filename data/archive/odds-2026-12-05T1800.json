@@ -1,0 +1,499 @@
+{
+  "fetched_at": "2026-12-05T18:00:08.320Z",
+  "trigger": "scheduled",
+  "source": "the-odds-api.com v4",
+  "sport": "americanfootball_ncaaf",
+  "books": [
+    "draftkings",
+    "fanduel",
+    "betmgm",
+    "caesars",
+    "betrivers",
+    "espnbet",
+    "fanatics",
+    "bovada",
+    "betonlineag"
+  ],
+  "requests_remaining": "455",
+  "game_count": 7,
+  "games": [
+    {
+      "id": "7343d0c535f8836e761813fdfa88c9f1",
+      "kickoff": "2026-12-05T17:08:10Z",
+      "away": "Wake Forest Demon Deacons",
+      "home": "Miami Hurricanes",
+      "books_counted": 5,
+      "spreads": {
+        "Miami Hurricanes": {
+          "consensus": -2.5,
+          "best_point": -2.5,
+          "best_book": "fanduel",
+          "best_price": -118,
+          "all": [
+            "fanduel:-2.5(-118)",
+            "draftkings:-2.5(-124)",
+            "betmgm:-2.5(-120)",
+            "espnbet:-2.5(-130)",
+            "bovada:-2.5(-120)"
+          ]
+        },
+        "Wake Forest Demon Deacons": {
+          "consensus": 2.5,
+          "best_point": 2.5,
+          "best_book": "espnbet",
+          "best_price": 100,
+          "all": [
+            "fanduel:+2.5(-112)",
+            "draftkings:+2.5(-107)",
+            "betmgm:+2.5(-108)",
+            "espnbet:+2.5(100)",
+            "bovada:+2.5(-110)"
+          ]
+        }
+      },
+      "total": {
+        "consensus": 61.5,
+        "best_over": {
+          "point": 60.5,
+          "book": "fanduel",
+          "price": -120
+        },
+        "best_under": {
+          "point": 62,
+          "book": "bovada",
+          "price": -115
+        },
+        "all": [
+          "fanduel:60.5",
+          "draftkings:61.5",
+          "betmgm:61.5",
+          "espnbet:61.5",
+          "bovada:62"
+        ]
+      },
+      "moneyline": {
+        "Miami Hurricanes": {
+          "consensus": -150,
+          "best_price": -140,
+          "best_book": "fanduel"
+        },
+        "Wake Forest Demon Deacons": {
+          "consensus": 115,
+          "best_price": 130,
+          "best_book": "espnbet"
+        }
+      }
+    },
+    {
+      "id": "b068208fbe9e48086225135cd7490938",
+      "kickoff": "2026-12-05T17:12:00Z",
+      "away": "Toledo Rockets",
+      "home": "Buffalo Bulls",
+      "books_counted": 5,
+      "spreads": {
+        "Buffalo Bulls": {
+          "consensus": 13.5,
+          "best_point": 14.5,
+          "best_book": "draftkings",
+          "best_price": -124,
+          "all": [
+            "fanduel:+13.5(-120)",
+            "draftkings:+14.5(-124)",
+            "espnbet:+13.5(-120)",
+            "betmgm:+14.5(-125)",
+            "bovada:+13.5(-115)"
+          ]
+        },
+        "Toledo Rockets": {
+          "consensus": -13.5,
+          "best_point": -13.5,
+          "best_book": "fanduel",
+          "best_price": -110,
+          "all": [
+            "fanduel:-13.5(-110)",
+            "draftkings:-14.5(-107)",
+            "espnbet:-13.5(-110)",
+            "betmgm:-14.5(-108)",
+            "bovada:-13.5(-115)"
+          ]
+        }
+      },
+      "total": {
+        "consensus": 40.5,
+        "best_over": {
+          "point": 40.5,
+          "book": "draftkings",
+          "price": -117
+        },
+        "best_under": {
+          "point": 42,
+          "book": "bovada",
+          "price": -115
+        },
+        "all": [
+          "fanduel:41.5",
+          "draftkings:40.5",
+          "espnbet:40.5",
+          "betmgm:40.5",
+          "bovada:42"
+        ]
+      },
+      "moneyline": {
+        "Buffalo Bulls": {
+          "consensus": 450,
+          "best_price": 550,
+          "best_book": "betmgm"
+        },
+        "Toledo Rockets": {
+          "consensus": -700,
+          "best_price": -650,
+          "best_book": "bovada"
+        }
+      }
+    },
+    {
+      "id": "10779f897a0eba5e7c3d5805ba179cdf",
+      "kickoff": "2026-12-05T21:00:00Z",
+      "away": "Texas Longhorns",
+      "home": "Georgia Bulldogs",
+      "books_counted": 7,
+      "spreads": {
+        "Georgia Bulldogs": {
+          "consensus": -8,
+          "best_point": -7.5,
+          "best_book": "draftkings",
+          "best_price": -115,
+          "all": [
+            "draftkings:-7.5(-115)",
+            "fanduel:-7.5(-120)",
+            "betonlineag:-8(-113)",
+            "espnbet:-9.5(100)",
+            "betmgm:-8(-110)",
+            "betrivers:-8(-113)",
+            "bovada:-8(-110)"
+          ]
+        },
+        "Texas Longhorns": {
+          "consensus": 8,
+          "best_point": 9.5,
+          "best_book": "espnbet",
+          "best_price": -120,
+          "all": [
+            "draftkings:+7.5(-105)",
+            "fanduel:+7.5(100)",
+            "betonlineag:+8(-107)",
+            "espnbet:+9.5(-120)",
+            "betmgm:+8(-108)",
+            "betrivers:+8(-109)",
+            "bovada:+8(-110)"
+          ]
+        }
+      },
+      "total": {
+        "consensus": 43.5,
+        "best_over": {
+          "point": 43,
+          "book": "betonlineag",
+          "price": -115
+        },
+        "best_under": {
+          "point": 43.5,
+          "book": "draftkings",
+          "price": -115
+        },
+        "all": [
+          "draftkings:43.5",
+          "fanduel:43.5",
+          "betonlineag:43",
+          "espnbet:43.5",
+          "betmgm:43.5",
+          "betrivers:43.5",
+          "bovada:43.5"
+        ]
+      },
+      "moneyline": {
+        "Georgia Bulldogs": {
+          "consensus": -340,
+          "best_price": -325,
+          "best_book": "betonlineag"
+        },
+        "Texas Longhorns": {
+          "consensus": 270,
+          "best_price": 275,
+          "best_book": "draftkings"
+        }
+      }
+    },
+    {
+      "id": "95fd102b4a525d900e4ef4991a705bba",
+      "kickoff": "2026-12-06T01:00:00Z",
+      "away": "UCLA Bruins",
+      "home": "Indiana Hoosiers",
+      "books_counted": 7,
+      "spreads": {
+        "Indiana Hoosiers": {
+          "consensus": -14,
+          "best_point": -13.5,
+          "best_book": "fanduel",
+          "best_price": -122,
+          "all": [
+            "draftkings:-14(-110)",
+            "fanduel:-13.5(-122)",
+            "betonlineag:-14(-115)",
+            "betmgm:-14(-110)",
+            "betrivers:-14(-109)",
+            "espnbet:-14.5(-105)",
+            "bovada:-14.5(-105)"
+          ]
+        },
+        "UCLA Bruins": {
+          "consensus": 14,
+          "best_point": 14.5,
+          "best_book": "espnbet",
+          "best_price": -115,
+          "all": [
+            "draftkings:+14(-110)",
+            "fanduel:+13.5(102)",
+            "betonlineag:+14(-105)",
+            "betmgm:+14(-108)",
+            "betrivers:+14(-114)",
+            "espnbet:+14.5(-115)",
+            "bovada:+14.5(-115)"
+          ]
+        }
+      },
+      "total": {
+        "consensus": 39.5,
+        "best_over": {
+          "point": 39.5,
+          "book": "draftkings",
+          "price": -110
+        },
+        "best_under": {
+          "point": 40,
+          "book": "betonlineag",
+          "price": -108
+        },
+        "all": [
+          "draftkings:39.5",
+          "fanduel:39.5",
+          "betonlineag:40",
+          "betmgm:39.5",
+          "betrivers:39.5",
+          "espnbet:39.5",
+          "bovada:40"
+        ]
+      },
+      "moneyline": {
+        "Indiana Hoosiers": {
+          "consensus": -670,
+          "best_price": -650,
+          "best_book": "draftkings"
+        },
+        "UCLA Bruins": {
+          "consensus": 488,
+          "best_price": 570,
+          "best_book": "fanduel"
+        }
+      }
+    },
+    {
+      "id": "12e7bc89aa0d4e8b7670d859e27b4aa2",
+      "kickoff": "2026-12-06T01:00:00Z",
+      "away": "North Texas Mean Green",
+      "home": "UTSA Roadrunners",
+      "books_counted": 7,
+      "spreads": {
+        "North Texas Mean Green": {
+          "consensus": 4.5,
+          "best_point": 4.5,
+          "best_book": "betrivers",
+          "best_price": -109,
+          "all": [
+            "fanduel:+4.5(-110)",
+            "betonlineag:+4(-101)",
+            "draftkings:+4.5(-110)",
+            "betmgm:+4.5(-110)",
+            "betrivers:+4.5(-109)",
+            "espnbet:+4.5(-110)",
+            "bovada:+4.5(-112)"
+          ]
+        },
+        "UTSA Roadrunners": {
+          "consensus": -4.5,
+          "best_point": -4,
+          "best_book": "betonlineag",
+          "best_price": -119,
+          "all": [
+            "fanduel:-4.5(-110)",
+            "betonlineag:-4(-119)",
+            "draftkings:-4.5(-110)",
+            "betmgm:-4.5(-108)",
+            "betrivers:-4.5(-113)",
+            "espnbet:-4.5(-110)",
+            "bovada:-4.5(-108)"
+          ]
+        }
+      },
+      "total": {
+        "consensus": 57.5,
+        "best_over": {
+          "point": 57.5,
+          "book": "fanduel",
+          "price": -110
+        },
+        "best_under": {
+          "point": 57.5,
+          "book": "fanduel",
+          "price": -110
+        },
+        "all": [
+          "fanduel:57.5",
+          "betonlineag:57.5",
+          "draftkings:57.5",
+          "betmgm:57.5",
+          "betrivers:57.5",
+          "espnbet:57.5",
+          "bovada:57.5"
+        ]
+      },
+      "moneyline": {
+        "North Texas Mean Green": {
+          "consensus": 165,
+          "best_price": 170,
+          "best_book": "betonlineag"
+        },
+        "UTSA Roadrunners": {
+          "consensus": -200,
+          "best_price": -195,
+          "best_book": "betonlineag"
+        }
+      }
+    },
+    {
+      "id": "ea19c798fc1f9c5f8c38a3a60be9448f",
+      "kickoff": "2026-12-12T20:00:00Z",
+      "away": "Navy Midshipmen",
+      "home": "Army Black Knights",
+      "books_counted": 6,
+      "spreads": {
+        "Army Black Knights": {
+          "consensus": -1.25,
+          "best_point": 1.5,
+          "best_book": "fanduel",
+          "best_price": -120,
+          "all": [
+            "draftkings:-1.5(-105)",
+            "fanduel:+1.5(-120)",
+            "betrivers:-1.5(-114)",
+            "espnbet:-1.5(100)",
+            "betmgm:-1(-110)",
+            "betonlineag:+0(-110)"
+          ]
+        },
+        "Navy Midshipmen": {
+          "consensus": 1.25,
+          "best_point": 1.5,
+          "best_book": "betrivers",
+          "best_price": -109,
+          "all": [
+            "draftkings:+1.5(-115)",
+            "fanduel:-1.5(100)",
+            "betrivers:+1.5(-109)",
+            "espnbet:+1.5(-120)",
+            "betmgm:+1(-108)",
+            "betonlineag:+0(-110)"
+          ]
+        }
+      },
+      "total": {
+        "consensus": 38.25,
+        "best_over": {
+          "point": 37.5,
+          "book": "fanduel",
+          "price": -120
+        },
+        "best_under": {
+          "point": 39.5,
+          "book": "betrivers",
+          "price": -103
+        },
+        "all": [
+          "draftkings:38.5",
+          "fanduel:37.5",
+          "betrivers:39.5",
+          "espnbet:37.5",
+          "betmgm:38.5",
+          "betonlineag:38"
+        ]
+      },
+      "moneyline": {
+        "Army Black Knights": {
+          "consensus": -115,
+          "best_price": -112,
+          "best_book": "betmgm"
+        },
+        "Navy Midshipmen": {
+          "consensus": -105,
+          "best_price": 102,
+          "best_book": "betrivers"
+        }
+      }
+    },
+    {
+      "id": "f009fa70a49dbbb086cac6fd37683994",
+      "kickoff": "2026-12-22T18:30:00Z",
+      "away": "Delaware Blue Hens",
+      "home": "Miami (OH) RedHawks",
+      "books_counted": 1,
+      "spreads": {
+        "Delaware Blue Hens": {
+          "consensus": 2.5,
+          "best_point": 2.5,
+          "best_book": "fanduel",
+          "best_price": 100,
+          "all": [
+            "fanduel:+2.5(100)"
+          ]
+        },
+        "Miami (OH) RedHawks": {
+          "consensus": -2.5,
+          "best_point": -2.5,
+          "best_book": "fanduel",
+          "best_price": -120,
+          "all": [
+            "fanduel:-2.5(-120)"
+          ]
+        }
+      },
+      "total": {
+        "consensus": 54.5,
+        "best_over": {
+          "point": 54.5,
+          "book": "fanduel",
+          "price": -114
+        },
+        "best_under": {
+          "point": 54.5,
+          "book": "fanduel",
+          "price": -106
+        },
+        "all": [
+          "fanduel:54.5"
+        ]
+      },
+      "moneyline": {
+        "Delaware Blue Hens": {
+          "consensus": 114,
+          "best_price": 114,
+          "best_book": "fanduel"
+        },
+        "Miami (OH) RedHawks": {
+          "consensus": -137,
+          "best_price": -137,
+          "best_book": "fanduel"
+        }
+      }
+    }
+  ]
+}
