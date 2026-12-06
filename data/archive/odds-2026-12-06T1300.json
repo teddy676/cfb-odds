@@ -1,0 +1,146 @@
+{
+  "fetched_at": "2026-12-06T13:00:03.899Z",
+  "trigger": "scheduled",
+  "source": "the-odds-api.com v4",
+  "sport": "americanfootball_ncaaf",
+  "books": [
+    "draftkings",
+    "fanduel",
+    "betmgm",
+    "caesars",
+    "betrivers",
+    "espnbet",
+    "fanatics",
+    "bovada",
+    "betonlineag"
+  ],
+  "requests_remaining": "440",
+  "game_count": 2,
+  "games": [
+    {
+      "id": "ea19c798fc1f9c5f8c38a3a60be9448f",
+      "kickoff": "2026-12-12T20:00:00Z",
+      "away": "Navy Midshipmen",
+      "home": "Army Black Knights",
+      "books_counted": 6,
+      "spreads": {
+        "Army Black Knights": {
+          "consensus": -1,
+          "best_point": 1.5,
+          "best_book": "fanduel",
+          "best_price": -120,
+          "all": [
+            "draftkings:-1.5(-105)",
+            "fanduel:+1.5(-120)",
+            "betrivers:-1(-110)",
+            "espnbet:-1.5(100)",
+            "betmgm:-1(-110)",
+            "betonlineag:+0(-110)"
+          ]
+        },
+        "Navy Midshipmen": {
+          "consensus": 1,
+          "best_point": 1.5,
+          "best_book": "draftkings",
+          "best_price": -115,
+          "all": [
+            "draftkings:+1.5(-115)",
+            "fanduel:-1.5(100)",
+            "betrivers:+1(-113)",
+            "espnbet:+1.5(-120)",
+            "betmgm:+1(-108)",
+            "betonlineag:+0(-110)"
+          ]
+        }
+      },
+      "total": {
+        "consensus": 38.25,
+        "best_over": {
+          "point": 37.5,
+          "book": "fanduel",
+          "price": -120
+        },
+        "best_under": {
+          "point": 39.5,
+          "book": "betrivers",
+          "price": -103
+        },
+        "all": [
+          "draftkings:38.5",
+          "fanduel:37.5",
+          "betrivers:39.5",
+          "espnbet:37.5",
+          "betmgm:38.5",
+          "betonlineag:38"
+        ]
+      },
+      "moneyline": {
+        "Army Black Knights": {
+          "consensus": -115,
+          "best_price": -112,
+          "best_book": "betmgm"
+        },
+        "Navy Midshipmen": {
+          "consensus": -105,
+          "best_price": -105,
+          "best_book": "draftkings"
+        }
+      }
+    },
+    {
+      "id": "f009fa70a49dbbb086cac6fd37683994",
+      "kickoff": "2026-12-22T18:30:00Z",
+      "away": "Delaware Blue Hens",
+      "home": "Miami (OH) RedHawks",
+      "books_counted": 1,
+      "spreads": {
+        "Delaware Blue Hens": {
+          "consensus": 2.5,
+          "best_point": 2.5,
+          "best_book": "fanduel",
+          "best_price": 100,
+          "all": [
+            "fanduel:+2.5(100)"
+          ]
+        },
+        "Miami (OH) RedHawks": {
+          "consensus": -2.5,
+          "best_point": -2.5,
+          "best_book": "fanduel",
+          "best_price": -120,
+          "all": [
+            "fanduel:-2.5(-120)"
+          ]
+        }
+      },
+      "total": {
+        "consensus": 54.5,
+        "best_over": {
+          "point": 54.5,
+          "book": "fanduel",
+          "price": -114
+        },
+        "best_under": {
+          "point": 54.5,
+          "book": "fanduel",
+          "price": -106
+        },
+        "all": [
+          "fanduel:54.5"
+        ]
+      },
+      "moneyline": {
+        "Delaware Blue Hens": {
+          "consensus": 114,
+          "best_price": 114,
+          "best_book": "fanduel"
+        },
+        "Miami (OH) RedHawks": {
+          "consensus": -137,
+          "best_price": -137,
+          "best_book": "fanduel"
+        }
+      }
+    }
+  ]
+}
