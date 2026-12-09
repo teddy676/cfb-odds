@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08T23:00:06.457Z",
+  "fetched_at": "2026-12-09T13:00:06.424Z",
   "trigger": "scheduled",
   "source": "the-odds-api.com v4",
   "sport": "americanfootball_ncaaf",
@@ -14,7 +14,7 @@
     "bovada",
     "betonlineag"
   ],
-  "requests_remaining": "416",
+  "requests_remaining": "413",
   "game_count": 49,
   "games": [
     {
@@ -22,36 +22,34 @@
       "kickoff": "2026-12-12T20:00:00Z",
       "away": "Navy Midshipmen",
       "home": "Army Black Knights",
-      "books_counted": 7,
+      "books_counted": 6,
       "spreads": {
         "Army Black Knights": {
-          "consensus": 2,
+          "consensus": 2.5,
           "best_point": 2.5,
           "best_book": "espnbet",
-          "best_price": -105,
+          "best_price": 105,
           "all": [
-            "draftkings:+2.5(-115)",
-            "fanduel:+1.5(-106)",
-            "betrivers:+2(-112)",
-            "espnbet:+2.5(-105)",
-            "betmgm:+1.5(-110)",
-            "betonlineag:+2(-110)",
-            "bovada:+2(-112)"
+            "draftkings:+2.5(-112)",
+            "fanduel:+2.5(-110)",
+            "betrivers:+2(-103)",
+            "espnbet:+2.5(105)",
+            "betmgm:+2.5(-108)",
+            "bovada:+2.5(-110)"
           ]
         },
         "Navy Midshipmen": {
-          "consensus": -2,
-          "best_point": -1.5,
-          "best_book": "betmgm",
-          "best_price": -108,
+          "consensus": -2.5,
+          "best_point": -2,
+          "best_book": "betrivers",
+          "best_price": -121,
           "all": [
-            "draftkings:-2.5(-105)",
-            "fanduel:-1.5(-114)",
-            "betrivers:-2(-112)",
-            "espnbet:-2.5(-115)",
-            "betmgm:-1.5(-108)",
-            "betonlineag:-2(-110)",
-            "bovada:-2(-108)"
+            "draftkings:-2.5(-108)",
+            "fanduel:-2.5(-110)",
+            "betrivers:-2(-121)",
+            "espnbet:-2.5(-125)",
+            "betmgm:-2.5(-110)",
+            "bovada:-2.5(-110)"
           ]
         }
       },
@@ -60,7 +58,7 @@
         "best_over": {
           "point": 36.5,
           "book": "espnbet",
-          "price": -120
+          "price": -125
         },
         "best_under": {
           "point": 37.5,
@@ -73,20 +71,19 @@
           "betrivers:37.5",
           "espnbet:36.5",
           "betmgm:37.5",
-          "betonlineag:37.5",
-          "bovada:37.5"
+          "bovada:37"
         ]
       },
       "moneyline": {
         "Army Black Knights": {
-          "consensus": 105,
-          "best_price": 115,
+          "consensus": 115.5,
+          "best_price": 120,
           "best_book": "espnbet"
         },
         "Navy Midshipmen": {
-          "consensus": -125,
-          "best_price": -120,
-          "best_book": "betmgm"
+          "consensus": -137.5,
+          "best_price": -132,
+          "best_book": "fanduel"
         }
       }
     },
@@ -95,17 +92,16 @@
       "kickoff": "2026-12-15T22:30:00Z",
       "away": "Kennesaw State Owls",
       "home": "Tulsa Golden Hurricane",
-      "books_counted": 7,
+      "books_counted": 6,
       "spreads": {
         "Kennesaw State Owls": {
-          "consensus": 7,
+          "consensus": 6.75,
           "best_point": 7,
           "best_book": "bovada",
           "best_price": -105,
           "all": [
             "fanduel:+6.5(104)",
             "espnbet:+6.5(-105)",
-            "betonlineag:+7(-108)",
             "betrivers:+6.5(-106)",
             "bovada:+7(-105)",
             "draftkings:+7(-108)",
@@ -113,14 +109,13 @@
           ]
         },
         "Tulsa Golden Hurricane": {
-          "consensus": -7,
+          "consensus": -6.75,
           "best_point": -6.5,
           "best_book": "espnbet",
           "best_price": -115,
           "all": [
             "fanduel:-6.5(-124)",
             "espnbet:-6.5(-115)",
-            "betonlineag:-7(-112)",
             "betrivers:-6.5(-118)",
             "bovada:-7(-115)",
             "draftkings:-7(-112)",
@@ -129,7 +124,7 @@
         }
       },
       "total": {
-        "consensus": 53,
+        "consensus": 52.75,
         "best_over": {
           "point": 52.5,
           "book": "fanduel",
@@ -143,7 +138,6 @@
         "all": [
           "fanduel:52.5",
           "espnbet:53.5",
-          "betonlineag:53.5",
           "betrivers:52.5",
           "bovada:53",
           "draftkings:53.5",
@@ -177,7 +171,7 @@
           "best_price": -108,
           "all": [
             "fanduel:+11.5(-106)",
-            "betonlineag:+11.5(-110)",
+            "espnbet:+11.5(-105)",
             "betrivers:+11(-105)",
             "bovada:+12(-110)",
             "draftkings:+11.5(-105)",
@@ -191,7 +185,7 @@
           "best_price": -120,
           "all": [
             "fanduel:-11.5(-114)",
-            "betonlineag:-11.5(-110)",
+            "espnbet:-11.5(-115)",
             "betrivers:-11(-120)",
             "bovada:-12(-110)",
             "draftkings:-11.5(-115)",
@@ -208,12 +202,12 @@
         },
         "best_under": {
           "point": 58.5,
-          "book": "bovada",
-          "price": -110
+          "book": "espnbet",
+          "price": -115
         },
         "all": [
           "fanduel:57.5",
-          "betonlineag:57.5",
+          "espnbet:58.5",
           "betrivers:57.5",
           "bovada:58.5",
           "draftkings:57.5",
@@ -222,12 +216,12 @@
       },
       "moneyline": {
         "Buffalo Bulls": {
-          "consensus": 355,
+          "consensus": 357.5,
           "best_price": 360,
           "best_book": "fanduel"
         },
         "North Texas Mean Green": {
-          "consensus": -460,
+          "consensus": -462.5,
           "best_price": -440,
           "best_book": "draftkings"
         }
@@ -242,15 +236,15 @@
       "spreads": {
         "Fresno State Bulldogs": {
           "consensus": -5.5,
-          "best_point": -4.5,
-          "best_book": "betonlineag",
-          "best_price": -110,
+          "best_point": -5,
+          "best_book": "bovada",
+          "best_price": -112,
           "all": [
             "fanduel:-5.5(-114)",
-            "betonlineag:-4.5(-110)",
+            "espnbet:-5.5(-110)",
             "bovada:-5(-112)",
             "draftkings:-5.5(-110)",
-            "betrivers:-5.5(-115)",
+            "betrivers:-5.5(-106)",
             "betmgm:-5.5(-108)"
           ]
         },
@@ -261,10 +255,10 @@
           "best_price": -106,
           "all": [
             "fanduel:+5.5(-106)",
-            "betonlineag:+4.5(-110)",
+            "espnbet:+5.5(-110)",
             "bovada:+5(-108)",
             "draftkings:+5.5(-110)",
-            "betrivers:+5.5(-108)",
+            "betrivers:+5.5(-117)",
             "betmgm:+5.5(-110)"
           ]
         }
@@ -283,7 +277,7 @@
         },
         "all": [
           "fanduel:55.5",
-          "betonlineag:55.5",
+          "espnbet:55.5",
           "bovada:56",
           "draftkings:55.5",
           "betrivers:55.5",
@@ -292,13 +286,13 @@
       },
       "moneyline": {
         "Fresno State Bulldogs": {
-          "consensus": -218,
+          "consensus": -216.5,
           "best_price": -210,
-          "best_book": "betmgm"
+          "best_book": "espnbet"
         },
         "South Alabama Jaguars": {
-          "consensus": 180,
-          "best_price": 200,
+          "consensus": 178,
+          "best_price": 185,
           "best_book": "betrivers"
         }
       }
@@ -308,7 +302,7 @@
       "kickoff": "2026-12-18T16:00:00Z",
       "away": "UConn Huskies",
       "home": "Florida Atlantic Owls",
-      "books_counted": 7,
+      "books_counted": 6,
       "spreads": {
         "Florida Atlantic Owls": {
           "consensus": 3,
@@ -318,9 +312,8 @@
           "all": [
             "fanduel:+3.5(-122)",
             "espnbet:+2.5(-105)",
-            "betonlineag:+3(-120)",
             "betrivers:+3(-114)",
-            "bovada:+3(-115)",
+            "bovada:+2.5(-103)",
             "draftkings:+3(-115)",
             "betmgm:+3(-115)"
           ]
@@ -333,9 +326,8 @@
           "all": [
             "fanduel:-3.5(102)",
             "espnbet:-2.5(-115)",
-            "betonlineag:-3(100)",
             "betrivers:-3(-109)",
-            "bovada:-3(-105)",
+            "bovada:-2.5(-117)",
             "draftkings:-3(-105)",
             "betmgm:-3(-105)"
           ]
@@ -356,7 +348,6 @@
         "all": [
           "fanduel:65.5",
           "espnbet:65.5",
-          "betonlineag:65.5",
           "betrivers:65.5",
           "bovada:65.5",
           "draftkings:65.5",
@@ -365,14 +356,14 @@
       },
       "moneyline": {
         "Florida Atlantic Owls": {
-          "consensus": 125,
-          "best_price": 132,
-          "best_book": "bovada"
+          "consensus": 127.5,
+          "best_price": 130,
+          "best_book": "espnbet"
         },
         "UConn Huskies": {
           "consensus": -150,
           "best_price": -145,
-          "best_book": "espnbet"
+          "best_book": "betmgm"
         }
       }
     },
@@ -381,7 +372,7 @@
       "kickoff": "2026-12-18T19:30:00Z",
       "away": "Cincinnati Bearcats",
       "home": "Alabama Crimson Tide",
-      "books_counted": 7,
+      "books_counted": 6,
       "spreads": {
         "Alabama Crimson Tide": {
           "consensus": -13.5,
@@ -391,7 +382,6 @@
           "all": [
             "fanduel:-13.5(-110)",
             "espnbet:-13.5(-105)",
-            "betonlineag:-13.5(-110)",
             "betrivers:-13.5(-110)",
             "draftkings:-13.5(-110)",
             "bovada:-13.5(-112)",
@@ -406,7 +396,6 @@
           "all": [
             "fanduel:+13.5(-110)",
             "espnbet:+13.5(-115)",
-            "betonlineag:+13.5(-110)",
             "betrivers:+13.5(-113)",
             "draftkings:+13.5(-110)",
             "bovada:+13.5(-108)",
@@ -429,7 +418,6 @@
         "all": [
           "fanduel:54.5",
           "espnbet:54.5",
-          "betonlineag:54.5",
           "betrivers:54.5",
           "draftkings:54.5",
           "bovada:54.5",
@@ -454,35 +442,31 @@
       "kickoff": "2026-12-19T01:00:00Z",
       "away": "Indiana Hoosiers",
       "home": "BYU Cougars",
-      "books_counted": 7,
+      "books_counted": 5,
       "spreads": {
         "BYU Cougars": {
           "consensus": -1.5,
-          "best_point": 0.5,
-          "best_book": "betrivers",
-          "best_price": -113,
+          "best_point": -1.5,
+          "best_book": "espnbet",
+          "best_price": -110,
           "all": [
             "fanduel:-1.5(-116)",
             "draftkings:-1.5(-115)",
-            "betonlineag:-2(-110)",
-            "betrivers:+0.5(-113)",
+            "betrivers:-1.5(-112)",
             "betmgm:-2(-108)",
-            "bovada:-1.5(-110)",
             "espnbet:-1.5(-110)"
           ]
         },
         "Indiana Hoosiers": {
           "consensus": 1.5,
           "best_point": 2,
-          "best_book": "betonlineag",
+          "best_book": "betmgm",
           "best_price": -110,
           "all": [
             "fanduel:+1.5(-104)",
             "draftkings:+1.5(-105)",
-            "betonlineag:+2(-110)",
-            "betrivers:-0.5(-109)",
+            "betrivers:+1.5(-110)",
             "betmgm:+2(-110)",
-            "bovada:+1.5(-110)",
             "espnbet:+1.5(-110)"
           ]
         }
@@ -495,28 +479,26 @@
           "price": -110
         },
         "best_under": {
-          "point": 44,
-          "book": "bovada",
+          "point": 43.5,
+          "book": "fanduel",
           "price": -110
         },
         "all": [
           "fanduel:43.5",
           "draftkings:43.5",
-          "betonlineag:43.5",
           "betrivers:43.5",
           "betmgm:43.5",
-          "bovada:44",
           "espnbet:43.5"
         ]
       },
       "moneyline": {
         "BYU Cougars": {
-          "consensus": -126,
-          "best_price": -113,
+          "consensus": -125,
+          "best_price": -122,
           "best_book": "betrivers"
         },
         "Indiana Hoosiers": {
-          "consensus": 106,
+          "consensus": 105,
           "best_price": 110,
           "best_book": "draftkings"
         }
@@ -527,41 +509,39 @@
       "kickoff": "2026-12-19T17:00:00Z",
       "away": "Iowa Hawkeyes",
       "home": "Tennessee Volunteers",
-      "books_counted": 7,
+      "books_counted": 6,
       "spreads": {
         "Iowa Hawkeyes": {
-          "consensus": 4,
-          "best_point": 4.5,
-          "best_book": "betrivers",
-          "best_price": -114,
+          "consensus": 4.25,
+          "best_point": 5.5,
+          "best_book": "espnbet",
+          "best_price": -110,
           "all": [
             "fanduel:+4.5(-115)",
-            "draftkings:+4(-112)",
-            "betonlineag:+4(-110)",
+            "draftkings:+4(-110)",
             "betrivers:+4.5(-114)",
-            "betmgm:+4(-110)",
+            "betmgm:+4(-105)",
             "bovada:+4(-110)",
-            "espnbet:+3.5(-105)"
+            "espnbet:+5.5(-110)"
           ]
         },
         "Tennessee Volunteers": {
-          "consensus": -4,
-          "best_point": -3.5,
-          "best_book": "espnbet",
-          "best_price": -115,
+          "consensus": -4.25,
+          "best_point": -4,
+          "best_book": "draftkings",
+          "best_price": -110,
           "all": [
             "fanduel:-4.5(-105)",
-            "draftkings:-4(-108)",
-            "betonlineag:-4(-110)",
+            "draftkings:-4(-110)",
             "betrivers:-4.5(-109)",
-            "betmgm:-4(-108)",
+            "betmgm:-4(-112)",
             "bovada:-4(-110)",
-            "espnbet:-3.5(-115)"
+            "espnbet:-5.5(-110)"
           ]
         }
       },
       "total": {
-        "consensus": 37,
+        "consensus": 37.25,
         "best_over": {
           "point": 36.5,
           "book": "draftkings",
@@ -575,7 +555,6 @@
         "all": [
           "fanduel:37.5",
           "draftkings:36.5",
-          "betonlineag:37",
           "betrivers:36.5",
           "betmgm:37.5",
           "bovada:37",
@@ -584,14 +563,14 @@
       },
       "moneyline": {
         "Iowa Hawkeyes": {
-          "consensus": 164,
-          "best_price": 172,
-          "best_book": "bovada"
+          "consensus": 164.5,
+          "best_price": 180,
+          "best_book": "espnbet"
         },
         "Tennessee Volunteers": {
-          "consensus": -198,
-          "best_price": -190,
-          "best_book": "espnbet"
+          "consensus": -202.5,
+          "best_price": -194,
+          "best_book": "fanduel"
         }
       }
     },
@@ -600,7 +579,7 @@
       "kickoff": "2026-12-19T20:30:00Z",
       "away": "Boise State Broncos",
       "home": "Texas Longhorns",
-      "books_counted": 7,
+      "books_counted": 6,
       "spreads": {
         "Boise State Broncos": {
           "consensus": 20.5,
@@ -610,11 +589,10 @@
           "all": [
             "fanduel:+20.5(-105)",
             "draftkings:+20.5(-110)",
-            "betonlineag:+20.5(-105)",
-            "betmgm:+20.5(-108)",
+            "betmgm:+20.5(-105)",
             "betrivers:+20.5(-112)",
             "bovada:+20.5(-105)",
-            "espnbet:+20.5(-110)"
+            "espnbet:+20.5(-105)"
           ]
         },
         "Texas Longhorns": {
@@ -625,11 +603,10 @@
           "all": [
             "fanduel:-20.5(-115)",
             "draftkings:-20.5(-110)",
-            "betonlineag:-20.5(-115)",
-            "betmgm:-20.5(-110)",
+            "betmgm:-20.5(-112)",
             "betrivers:-20.5(-112)",
             "bovada:-20.5(-115)",
-            "espnbet:-20.5(-110)"
+            "espnbet:-20.5(-115)"
           ]
         }
       },
@@ -648,7 +625,6 @@
         "all": [
           "fanduel:51.5",
           "draftkings:51.5",
-          "betonlineag:51.5",
           "betmgm:51.5",
           "betrivers:51.5",
           "bovada:51.5",
@@ -657,13 +633,13 @@
       },
       "moneyline": {
         "Boise State Broncos": {
-          "consensus": 850,
-          "best_price": 900,
-          "best_book": "betrivers"
+          "consensus": 880,
+          "best_price": 950,
+          "best_book": "betmgm"
         },
         "Texas Longhorns": {
-          "consensus": -1450,
-          "best_price": -1200,
+          "consensus": -1475,
+          "best_price": -1400,
           "best_book": "betmgm"
         }
       }
@@ -673,35 +649,33 @@
       "kickoff": "2026-12-20T00:30:00Z",
       "away": "Texas Tech Red Raiders",
       "home": "Miami Hurricanes",
-      "books_counted": 7,
+      "books_counted": 6,
       "spreads": {
         "Miami Hurricanes": {
-          "consensus": -7,
+          "consensus": -6.75,
           "best_point": -6.5,
           "best_book": "betrivers",
           "best_price": -118,
           "all": [
             "draftkings:-7(-112)",
             "fanduel:-6.5(-124)",
-            "betonlineag:-7(-115)",
             "betrivers:-6.5(-118)",
             "betmgm:-7(-110)",
-            "bovada:-7(-108)",
+            "bovada:-7(-115)",
             "espnbet:-6.5(-130)"
           ]
         },
         "Texas Tech Red Raiders": {
-          "consensus": 7,
+          "consensus": 6.75,
           "best_point": 7,
-          "best_book": "betonlineag",
+          "best_book": "bovada",
           "best_price": -105,
           "all": [
             "draftkings:+7(-108)",
             "fanduel:+6.5(104)",
-            "betonlineag:+7(-105)",
             "betrivers:+6.5(-105)",
             "betmgm:+7(-108)",
-            "bovada:+7(-112)",
+            "bovada:+7(-105)",
             "espnbet:+6.5(105)"
           ]
         }
@@ -709,9 +683,9 @@
       "total": {
         "consensus": 64.5,
         "best_over": {
-          "point": 63.5,
-          "book": "betmgm",
-          "price": -110
+          "point": 64.5,
+          "book": "draftkings",
+          "price": -108
         },
         "best_under": {
           "point": 64.5,
@@ -721,9 +695,8 @@
         "all": [
           "draftkings:64.5",
           "fanduel:64.5",
-          "betonlineag:64",
           "betrivers:64.5",
-          "betmgm:63.5",
+          "betmgm:64.5",
           "bovada:64.5",
           "espnbet:64.5"
         ]
@@ -735,8 +708,8 @@
           "best_book": "espnbet"
         },
         "Texas Tech Red Raiders": {
-          "consensus": 215,
-          "best_price": 220,
+          "consensus": 212.5,
+          "best_price": 230,
           "best_book": "bovada"
         }
       }
@@ -746,7 +719,7 @@
       "kickoff": "2026-12-21T16:00:00Z",
       "away": "Appalachian State Mountaineers",
       "home": "Middle Tennessee Blue Raiders",
-      "books_counted": 7,
+      "books_counted": 6,
       "spreads": {
         "Appalachian State Mountaineers": {
           "consensus": -3.5,
@@ -754,33 +727,31 @@
           "best_book": "bovada",
           "best_price": -117,
           "all": [
-            "fanduel:-3.5(100)",
+            "fanduel:-3.5(-108)",
             "espnbet:-3.5(100)",
-            "betonlineag:-3.5(-105)",
             "betrivers:-3.5(-112)",
             "bovada:-3(-117)",
-            "draftkings:-3.5(-110)",
+            "draftkings:-3.5(-102)",
             "betmgm:-3.5(-105)"
           ]
         },
         "Middle Tennessee Blue Raiders": {
           "consensus": 3.5,
           "best_point": 3.5,
-          "best_book": "draftkings",
-          "best_price": -110,
+          "best_book": "fanduel",
+          "best_price": -112,
           "all": [
-            "fanduel:+3.5(-120)",
+            "fanduel:+3.5(-112)",
             "espnbet:+3.5(-120)",
-            "betonlineag:+3.5(-115)",
             "betrivers:+3.5(-112)",
             "bovada:+3(-103)",
-            "draftkings:+3.5(-110)",
-            "betmgm:+3.5(-112)"
+            "draftkings:+3.5(-118)",
+            "betmgm:+3.5(-115)"
           ]
         }
       },
       "total": {
-        "consensus": 52.5,
+        "consensus": 52.75,
         "best_over": {
           "point": 52.5,
           "book": "fanduel",
@@ -788,27 +759,26 @@
         },
         "best_under": {
           "point": 53.5,
-          "book": "betonlineag",
-          "price": -110
+          "book": "draftkings",
+          "price": -115
         },
         "all": [
           "fanduel:52.5",
           "espnbet:52.5",
-          "betonlineag:53.5",
           "betrivers:52.5",
           "bovada:53",
-          "draftkings:52.5",
-          "betmgm:52.5"
+          "draftkings:53.5",
+          "betmgm:53.5"
         ]
       },
       "moneyline": {
         "Appalachian State Mountaineers": {
-          "consensus": -166.5,
-          "best_price": -155,
+          "consensus": -167,
+          "best_price": -165,
           "best_book": "espnbet"
         },
         "Middle Tennessee Blue Raiders": {
-          "consensus": 140.5,
+          "consensus": 141.5,
           "best_price": 145,
           "best_book": "draftkings"
         }
@@ -819,36 +789,34 @@
       "kickoff": "2026-12-21T19:30:00Z",
       "away": "Western Michigan Broncos",
       "home": "Texas State Bobcats",
-      "books_counted": 7,
+      "books_counted": 6,
       "spreads": {
         "Texas State Bobcats": {
-          "consensus": -10,
+          "consensus": -10.25,
           "best_point": -9.5,
           "best_book": "betrivers",
           "best_price": -117,
           "all": [
             "fanduel:-10.5(-105)",
-            "betonlineag:-10(-113)",
             "espnbet:-10.5(-105)",
             "betrivers:-9.5(-117)",
             "bovada:-10(-112)",
-            "draftkings:-10(-115)",
-            "betmgm:-10(-108)"
+            "draftkings:-10.5(-108)",
+            "betmgm:-10(-112)"
           ]
         },
         "Western Michigan Broncos": {
-          "consensus": 10,
+          "consensus": 10.25,
           "best_point": 10.5,
-          "best_book": "fanduel",
-          "best_price": -115,
+          "best_book": "draftkings",
+          "best_price": -112,
           "all": [
             "fanduel:+10.5(-115)",
-            "betonlineag:+10(-107)",
             "espnbet:+10.5(-115)",
             "betrivers:+9.5(-107)",
             "bovada:+10(-108)",
-            "draftkings:+10(-105)",
-            "betmgm:+10(-110)"
+            "draftkings:+10.5(-112)",
+            "betmgm:+10(-108)"
           ]
         }
       },
@@ -861,12 +829,11 @@
         },
         "best_under": {
           "point": 56.5,
-          "book": "betonlineag",
-          "price": -110
+          "book": "bovada",
+          "price": -108
         },
         "all": [
           "fanduel:55.5",
-          "betonlineag:56.5",
           "espnbet:55.5",
           "betrivers:55.5",
           "bovada:56.5",
@@ -881,7 +848,7 @@
           "best_book": "betmgm"
         },
         "Western Michigan Broncos": {
-          "consensus": 282.5,
+          "consensus": 285,
           "best_price": 290,
           "best_book": "espnbet"
         }
@@ -892,16 +859,15 @@
       "kickoff": "2026-12-22T18:30:00Z",
       "away": "Delaware Blue Hens",
       "home": "Miami (OH) RedHawks",
-      "books_counted": 6,
+      "books_counted": 5,
       "spreads": {
         "Delaware Blue Hens": {
-          "consensus": -2.75,
+          "consensus": -2.5,
           "best_point": -2.5,
           "best_book": "betrivers",
           "best_price": -117,
           "all": [
             "fanduel:-2.5(-134)",
-            "betonlineag:-3(-104)",
             "betrivers:-2.5(-117)",
             "bovada:-2.5(-117)",
             "draftkings:-3(-105)",
@@ -909,13 +875,12 @@
           ]
         },
         "Miami (OH) RedHawks": {
-          "consensus": 2.75,
+          "consensus": 2.5,
           "best_point": 3,
           "best_book": "betmgm",
           "best_price": -110,
           "all": [
             "fanduel:+2.5(110)",
-            "betonlineag:+3(-116)",
             "betrivers:+2.5(-107)",
             "bovada:+2.5(-103)",
             "draftkings:+3(-115)",
@@ -931,13 +896,12 @@
           "price": -106
         },
         "best_under": {
-          "point": 56.5,
-          "book": "betonlineag",
-          "price": -110
+          "point": 55.5,
+          "book": "fanduel",
+          "price": -114
         },
         "all": [
           "fanduel:55.5",
-          "betonlineag:56.5",
           "betrivers:55.5",
           "bovada:55.5",
           "draftkings:55.5",
@@ -962,17 +926,16 @@
       "kickoff": "2026-12-22T22:00:00Z",
       "away": "Toledo Rockets",
       "home": "Georgia Southern Eagles",
-      "books_counted": 7,
+      "books_counted": 6,
       "spreads": {
         "Georgia Southern Eagles": {
           "consensus": -7.5,
           "best_point": -7.5,
-          "best_book": "fanduel",
-          "best_price": 100,
+          "best_book": "espnbet",
+          "best_price": -105,
           "all": [
-            "fanduel:-7.5(100)",
+            "fanduel:-7.5(-108)",
             "espnbet:-7.5(-105)",
-            "betonlineag:-7.5(-110)",
             "betrivers:-7.5(-108)",
             "bovada:-8(-108)",
             "draftkings:-7.5(-105)",
@@ -985,9 +948,8 @@
           "best_book": "bovada",
           "best_price": -112,
           "all": [
-            "fanduel:+7.5(-120)",
+            "fanduel:+7.5(-112)",
             "espnbet:+7.5(-115)",
-            "betonlineag:+7.5(-110)",
             "betrivers:+7.5(-115)",
             "bovada:+8(-112)",
             "draftkings:+7.5(-115)",
@@ -996,7 +958,7 @@
         }
       },
       "total": {
-        "consensus": 51.5,
+        "consensus": 50.75,
         "best_over": {
           "point": 50.5,
           "book": "fanduel",
@@ -1010,17 +972,16 @@
         "all": [
           "fanduel:50.5",
           "espnbet:51.5",
-          "betonlineag:51.5",
           "betrivers:51.5",
           "bovada:51",
-          "draftkings:51.5",
-          "betmgm:51.5"
+          "draftkings:50.5",
+          "betmgm:50.5"
         ]
       },
       "moneyline": {
         "Georgia Southern Eagles": {
           "consensus": -296.5,
-          "best_price": -275,
+          "best_price": -285,
           "best_book": "fanduel"
         },
         "Toledo Rockets": {
@@ -1035,7 +996,7 @@
       "kickoff": "2026-12-23T01:30:00Z",
       "away": "Arizona State Sun Devils",
       "home": "Washington Huskies",
-      "books_counted": 7,
+      "books_counted": 6,
       "spreads": {
         "Arizona State Sun Devils": {
           "consensus": 4.5,
@@ -1045,7 +1006,6 @@
           "all": [
             "fanduel:+4.5(-108)",
             "espnbet:+4.5(-110)",
-            "betonlineag:+4.5(-110)",
             "betrivers:+4(-109)",
             "bovada:+5(-110)",
             "draftkings:+4.5(-110)",
@@ -1060,7 +1020,6 @@
           "all": [
             "fanduel:-4.5(-112)",
             "espnbet:-4.5(-110)",
-            "betonlineag:-4.5(-110)",
             "betrivers:-4(-114)",
             "bovada:-5(-110)",
             "draftkings:-4.5(-110)",
@@ -1083,7 +1042,6 @@
         "all": [
           "fanduel:50.5",
           "espnbet:50.5",
-          "betonlineag:50.5",
           "betrivers:50.5",
           "bovada:50",
           "draftkings:50.5",
@@ -1108,17 +1066,16 @@
       "kickoff": "2026-12-23T19:00:00Z",
       "away": "Louisiana Ragin Cajuns",
       "home": "Jacksonville State Gamecocks",
-      "books_counted": 7,
+      "books_counted": 6,
       "spreads": {
         "Jacksonville State Gamecocks": {
-          "consensus": -1,
+          "consensus": -1.25,
           "best_point": -1,
-          "best_book": "betonlineag",
+          "best_book": "bovada",
           "best_price": -110,
           "all": [
             "fanduel:-1.5(-112)",
-            "espnbet:-1.5(-105)",
-            "betonlineag:-1(-110)",
+            "espnbet:-1.5(-110)",
             "betrivers:-1(-112)",
             "bovada:-1(-110)",
             "draftkings:-1.5(-108)",
@@ -1126,14 +1083,13 @@
           ]
         },
         "Louisiana Ragin Cajuns": {
-          "consensus": 1,
+          "consensus": 1.25,
           "best_point": 1.5,
           "best_book": "fanduel",
           "best_price": -108,
           "all": [
             "fanduel:+1.5(-108)",
-            "espnbet:+1.5(-115)",
-            "betonlineag:+1(-110)",
+            "espnbet:+1.5(-110)",
             "betrivers:+1(-112)",
             "bovada:+1(-110)",
             "draftkings:+1.5(-112)",
@@ -1156,7 +1112,6 @@
         "all": [
           "fanduel:51.5",
           "espnbet:51.5",
-          "betonlineag:51.5",
           "betrivers:52.5",
           "bovada:51.5",
           "draftkings:51.5",
@@ -1165,12 +1120,12 @@
       },
       "moneyline": {
         "Jacksonville State Gamecocks": {
-          "consensus": -115,
+          "consensus": -117.5,
           "best_price": -115,
-          "best_book": "espnbet"
+          "best_book": "betrivers"
         },
         "Louisiana Ragin Cajuns": {
-          "consensus": -103.5,
+          "consensus": -1,
           "best_price": 100,
           "best_book": "fanduel"
         }
@@ -1181,19 +1136,18 @@
       "kickoff": "2026-12-23T22:30:00Z",
       "away": "UTSA Roadrunners",
       "home": "Air Force Falcons",
-      "books_counted": 7,
+      "books_counted": 6,
       "spreads": {
         "Air Force Falcons": {
           "consensus": -7.5,
-          "best_point": -7,
-          "best_book": "bovada",
-          "best_price": -112,
+          "best_point": -7.5,
+          "best_book": "draftkings",
+          "best_price": -105,
           "all": [
             "fanduel:-7.5(-110)",
-            "espnbet:-7.5(-105)",
-            "betonlineag:-7.5(-110)",
-            "bovada:-7(-112)",
-            "draftkings:-7.5(-102)",
+            "espnbet:-7.5(-110)",
+            "bovada:-7.5(-108)",
+            "draftkings:-7.5(-105)",
             "betrivers:-7.5(-110)",
             "betmgm:-7.5(-108)"
           ]
@@ -1205,12 +1159,11 @@
           "best_price": -110,
           "all": [
             "fanduel:+7.5(-110)",
-            "espnbet:+7.5(-115)",
-            "betonlineag:+7.5(-110)",
-            "bovada:+7(-108)",
-            "draftkings:+7.5(-118)",
+            "espnbet:+7.5(-110)",
+            "bovada:+7.5(-112)",
+            "draftkings:+7.5(-115)",
             "betrivers:+7.5(-113)",
-            "betmgm:+7.5(-112)"
+            "betmgm:+7.5(-110)"
           ]
         }
       },
@@ -1229,7 +1182,6 @@
         "all": [
           "fanduel:53.5",
           "espnbet:53.5",
-          "betonlineag:53.5",
           "bovada:53.5",
           "draftkings:53.5",
           "betrivers:53.5",
@@ -1238,14 +1190,14 @@
       },
       "moneyline": {
         "Air Force Falcons": {
-          "consensus": -285,
+          "consensus": -287.5,
           "best_price": -275,
           "best_book": "fanduel"
         },
         "UTSA Roadrunners": {
           "consensus": 230,
-          "best_price": 240,
-          "best_book": "betmgm"
+          "best_price": 245,
+          "best_book": "bovada"
         }
       }
     },
@@ -1254,21 +1206,20 @@
       "kickoff": "2026-12-24T00:30:00Z",
       "away": "Stanford Cardinal",
       "home": "Oregon State Beavers",
-      "books_counted": 7,
+      "books_counted": 6,
       "spreads": {
         "Oregon State Beavers": {
           "consensus": -2,
-          "best_point": -1,
-          "best_book": "betrivers",
-          "best_price": -112,
+          "best_point": -1.5,
+          "best_book": "espnbet",
+          "best_price": -115,
           "all": [
             "fanduel:-2.5(-105)",
-            "espnbet:-2.5(-105)",
-            "betonlineag:-1(-115)",
+            "espnbet:-1.5(-115)",
             "bovada:-2(-112)",
-            "draftkings:-1.5(-115)",
-            "betrivers:-1(-112)",
-            "betmgm:-2(-110)"
+            "draftkings:-2.5(-102)",
+            "betrivers:-1.5(-117)",
+            "betmgm:-2(-108)"
           ]
         },
         "Stanford Cardinal": {
@@ -1278,11 +1229,10 @@
           "best_price": -115,
           "all": [
             "fanduel:+2.5(-115)",
-            "espnbet:+2.5(-115)",
-            "betonlineag:+1(-105)",
+            "espnbet:+1.5(-105)",
             "bovada:+2(-108)",
-            "draftkings:+1.5(-105)",
-            "betrivers:+1(-112)",
+            "draftkings:+2.5(-118)",
+            "betrivers:+1.5(-107)",
             "betmgm:+2(-110)"
           ]
         }
@@ -1302,7 +1252,6 @@
         "all": [
           "fanduel:65.5",
           "espnbet:66.5",
-          "betonlineag:65.5",
           "bovada:65.5",
           "draftkings:65.5",
           "betrivers:65.5",
@@ -1312,11 +1261,11 @@
       "moneyline": {
         "Oregon State Beavers": {
           "consensus": -125,
-          "best_price": -115,
-          "best_book": "betrivers"
+          "best_price": -125,
+          "best_book": "fanduel"
         },
         "Stanford Cardinal": {
-          "consensus": 104.5,
+          "consensus": 105,
           "best_price": 115,
           "best_book": "bovada"
         }
@@ -1327,36 +1276,34 @@
       "kickoff": "2026-12-24T02:00:00Z",
       "away": "Liberty Flames",
       "home": "New Mexico Lobos",
-      "books_counted": 7,
+      "books_counted": 6,
       "spreads": {
         "Liberty Flames": {
           "consensus": -3,
-          "best_point": -3,
-          "best_book": "betonlineag",
-          "best_price": -110,
+          "best_point": -2.5,
+          "best_book": "espnbet",
+          "best_price": -120,
           "all": [
             "fanduel:-3.5(104)",
-            "espnbet:-3.5(-105)",
-            "betonlineag:-3(-110)",
+            "espnbet:-2.5(-120)",
             "bovada:-3(-110)",
             "draftkings:-3(-112)",
             "betrivers:-3(-113)",
-            "betmgm:-3(-115)"
+            "betmgm:-3(-108)"
           ]
         },
         "New Mexico Lobos": {
           "consensus": 3,
           "best_point": 3.5,
-          "best_book": "espnbet",
-          "best_price": -115,
+          "best_book": "fanduel",
+          "best_price": -124,
           "all": [
             "fanduel:+3.5(-124)",
-            "espnbet:+3.5(-115)",
-            "betonlineag:+3(-110)",
+            "espnbet:+2.5(100)",
             "bovada:+3(-110)",
             "draftkings:+3(-108)",
             "betrivers:+3(-110)",
-            "betmgm:+3(-105)"
+            "betmgm:+3(-110)"
           ]
         }
       },
@@ -1375,7 +1322,6 @@
         "all": [
           "fanduel:42.5",
           "espnbet:41.5",
-          "betonlineag:42.5",
           "bovada:42",
           "draftkings:41.5",
           "betrivers:41.5",
@@ -1384,14 +1330,14 @@
       },
       "moneyline": {
         "Liberty Flames": {
-          "consensus": -157,
-          "best_price": -150,
-          "best_book": "fanduel"
+          "consensus": -152.5,
+          "best_price": -145,
+          "best_book": "betmgm"
         },
         "New Mexico Lobos": {
-          "consensus": 131,
-          "best_price": 140,
-          "best_book": "espnbet"
+          "consensus": 129,
+          "best_price": 132,
+          "best_book": "bovada"
         }
       }
     },
@@ -1400,7 +1346,7 @@
       "kickoff": "2026-12-24T19:30:00Z",
       "away": "Wyoming Cowboys",
       "home": "Tulane Green Wave",
-      "books_counted": 7,
+      "books_counted": 6,
       "spreads": {
         "Tulane Green Wave": {
           "consensus": 2.5,
@@ -1410,7 +1356,6 @@
           "all": [
             "fanduel:+2.5(-110)",
             "espnbet:+1.5(-105)",
-            "betonlineag:+2.5(-110)",
             "bovada:+2.5(-105)",
             "draftkings:+2.5(-110)",
             "betrivers:+2.5(-109)",
@@ -1425,7 +1370,6 @@
           "all": [
             "fanduel:-2.5(-110)",
             "espnbet:-1.5(-115)",
-            "betonlineag:-2.5(-110)",
             "bovada:-2.5(-115)",
             "draftkings:-2.5(-110)",
             "betrivers:-2.5(-114)",
@@ -1448,7 +1392,6 @@
         "all": [
           "fanduel:45.5",
           "espnbet:45.5",
-          "betonlineag:45.5",
           "bovada:45.5",
           "draftkings:45.5",
           "betrivers:45.5",
@@ -1473,17 +1416,16 @@
       "kickoff": "2026-12-25T00:00:00Z",
       "away": "San Diego State Aztecs",
       "home": "UNLV Rebels",
-      "books_counted": 7,
+      "books_counted": 6,
       "spreads": {
         "San Diego State Aztecs": {
-          "consensus": 1.5,
+          "consensus": 1.75,
           "best_point": 2,
           "best_book": "bovada",
           "best_price": -108,
           "all": [
             "fanduel:+1.5(-105)",
             "espnbet:+1.5(-110)",
-            "betonlineag:+1(-105)",
             "bovada:+2(-108)",
             "draftkings:+1.5(-102)",
             "betrivers:+2(-110)",
@@ -1491,14 +1433,13 @@
           ]
         },
         "UNLV Rebels": {
-          "consensus": -1.5,
-          "best_point": -1,
-          "best_book": "betonlineag",
-          "best_price": -115,
+          "consensus": -1.75,
+          "best_point": -1.5,
+          "best_book": "espnbet",
+          "best_price": -110,
           "all": [
             "fanduel:-1.5(-115)",
             "espnbet:-1.5(-110)",
-            "betonlineag:-1(-115)",
             "bovada:-2(-112)",
             "draftkings:-1.5(-118)",
             "betrivers:-2(-113)",
@@ -1521,7 +1462,6 @@
         "all": [
           "fanduel:51.5",
           "espnbet:51.5",
-          "betonlineag:51.5",
           "bovada:51.5",
           "draftkings:51.5",
           "betrivers:51.5",
@@ -1530,14 +1470,14 @@
       },
       "moneyline": {
         "San Diego State Aztecs": {
-          "consensus": 109,
+          "consensus": 110,
           "best_price": 114,
           "best_book": "draftkings"
         },
         "UNLV Rebels": {
           "consensus": -130,
-          "best_price": -125,
-          "best_book": "espnbet"
+          "best_price": -130,
+          "best_book": "fanduel"
         }
       }
     },
@@ -1546,17 +1486,16 @@
       "kickoff": "2026-12-26T17:00:00Z",
       "away": "Virginia Cavaliers",
       "home": "Northwestern Wildcats",
-      "books_counted": 7,
+      "books_counted": 6,
       "spreads": {
         "Northwestern Wildcats": {
-          "consensus": -1,
+          "consensus": -1.25,
           "best_point": 1,
           "best_book": "betmgm",
           "best_price": -112,
           "all": [
             "fanduel:-1.5(-108)",
             "espnbet:-1.5(-105)",
-            "betonlineag:+0(-110)",
             "bovada:+1(-115)",
             "draftkings:-1.5(-108)",
             "betrivers:-1(-112)",
@@ -1564,14 +1503,13 @@
           ]
         },
         "Virginia Cavaliers": {
-          "consensus": 1,
+          "consensus": 1.25,
           "best_point": 1.5,
           "best_book": "fanduel",
           "best_price": -112,
           "all": [
             "fanduel:+1.5(-112)",
             "espnbet:+1.5(-115)",
-            "betonlineag:+0(-110)",
             "bovada:-1(-105)",
             "draftkings:+1.5(-112)",
             "betrivers:+1(-112)",
@@ -1594,7 +1532,6 @@
         "all": [
           "fanduel:42.5",
           "espnbet:42.5",
-          "betonlineag:42.5",
           "bovada:42.5",
           "draftkings:42.5",
           "betrivers:42.5",
@@ -1619,7 +1556,7 @@
       "kickoff": "2026-12-26T19:00:00Z",
       "away": "James Madison Dukes",
       "home": "Pittsburgh Panthers",
-      "books_counted": 7,
+      "books_counted": 6,
       "spreads": {
         "James Madison Dukes": {
           "consensus": -2.5,
@@ -1629,22 +1566,20 @@
           "all": [
             "fanduel:-2.5(-112)",
             "espnbet:-2.5(-115)",
-            "betonlineag:-3(-104)",
             "bovada:-2.5(-115)",
             "draftkings:-2.5(-115)",
             "betrivers:-2(-110)",
-            "betmgm:-2.5(-115)"
+            "betmgm:-2.5(-112)"
           ]
         },
         "Pittsburgh Panthers": {
           "consensus": 2.5,
-          "best_point": 3,
-          "best_book": "betonlineag",
-          "best_price": -116,
+          "best_point": 2.5,
+          "best_book": "espnbet",
+          "best_price": -105,
           "all": [
             "fanduel:+2.5(-108)",
             "espnbet:+2.5(-105)",
-            "betonlineag:+3(-116)",
             "bovada:+2.5(-105)",
             "draftkings:+2.5(-105)",
             "betrivers:+2(-113)",
@@ -1667,7 +1602,6 @@
         "all": [
           "fanduel:51.5",
           "espnbet:51.5",
-          "betonlineag:51.5",
           "bovada:51.5",
           "draftkings:51.5",
           "betrivers:52.5",
@@ -1692,7 +1626,7 @@
       "kickoff": "2026-12-26T20:30:00Z",
       "away": "Illinois Fighting Illini",
       "home": "North Carolina Tar Heels",
-      "books_counted": 7,
+      "books_counted": 6,
       "spreads": {
         "Illinois Fighting Illini": {
           "consensus": 4,
@@ -1702,7 +1636,6 @@
           "all": [
             "fanduel:+4.5(-115)",
             "espnbet:+3.5(-110)",
-            "betonlineag:+4(-115)",
             "bovada:+3.5(-108)",
             "draftkings:+4(-112)",
             "betrivers:+4(-109)",
@@ -1717,7 +1650,6 @@
           "all": [
             "fanduel:-4.5(-105)",
             "espnbet:-3.5(-110)",
-            "betonlineag:-4(-105)",
             "bovada:-3.5(-112)",
             "draftkings:-4(-108)",
             "betrivers:-4(-114)",
@@ -1733,14 +1665,13 @@
           "price": -105
         },
         "best_under": {
-          "point": 49,
-          "book": "betonlineag",
-          "price": -110
+          "point": 48.5,
+          "book": "fanduel",
+          "price": -115
         },
         "all": [
           "fanduel:48.5",
           "espnbet:48.5",
-          "betonlineag:49",
           "bovada:48.5",
           "draftkings:48.5",
           "betrivers:48.5",
@@ -1765,17 +1696,16 @@
       "kickoff": "2026-12-26T22:30:00Z",
       "away": "Marshall Thundering Herd",
       "home": "Central Michigan Chippewas",
-      "books_counted": 7,
+      "books_counted": 6,
       "spreads": {
         "Central Michigan Chippewas": {
           "consensus": 2.5,
           "best_point": 2.5,
-          "best_book": "betonlineag",
+          "best_book": "betmgm",
           "best_price": -110,
           "all": [
             "fanduel:+2.5(-115)",
             "espnbet:+1.5(-105)",
-            "betonlineag:+2.5(-110)",
             "bovada:+2(-108)",
             "draftkings:+2.5(-112)",
             "betrivers:+2.5(-117)",
@@ -1790,7 +1720,6 @@
           "all": [
             "fanduel:-2.5(-105)",
             "espnbet:-1.5(-115)",
-            "betonlineag:-2.5(-110)",
             "bovada:-2(-112)",
             "draftkings:-2.5(-108)",
             "betrivers:-2.5(-107)",
@@ -1801,8 +1730,8 @@
       "total": {
         "consensus": 48.5,
         "best_over": {
-          "point": 48,
-          "book": "betonlineag",
+          "point": 48.5,
+          "book": "fanduel",
           "price": -110
         },
         "best_under": {
@@ -1813,7 +1742,6 @@
         "all": [
           "fanduel:48.5",
           "espnbet:48.5",
-          "betonlineag:48",
           "bovada:49",
           "draftkings:48.5",
           "betrivers:49.5",
@@ -1822,12 +1750,12 @@
       },
       "moneyline": {
         "Central Michigan Chippewas": {
-          "consensus": 105,
+          "consensus": 108.5,
           "best_price": 110,
-          "best_book": "bovada"
+          "best_book": "espnbet"
         },
         "Marshall Thundering Herd": {
-          "consensus": -125,
+          "consensus": -130,
           "best_price": -122,
           "best_book": "fanduel"
         }
@@ -1838,17 +1766,16 @@
       "kickoff": "2026-12-27T00:30:00Z",
       "away": "Minnesota Golden Gophers",
       "home": "UCF Knights",
-      "books_counted": 7,
+      "books_counted": 6,
       "spreads": {
         "Minnesota Golden Gophers": {
-          "consensus": 3,
+          "consensus": 3.25,
           "best_point": 3.5,
           "best_book": "fanduel",
           "best_price": -114,
           "all": [
             "fanduel:+3.5(-114)",
-            "espnbet:+2.5(-105)",
-            "betonlineag:+3(-105)",
+            "espnbet:+2.5(100)",
             "bovada:+3.5(-117)",
             "draftkings:+3.5(-118)",
             "betrivers:+3(-112)",
@@ -1856,14 +1783,13 @@
           ]
         },
         "UCF Knights": {
-          "consensus": -3,
+          "consensus": -3.25,
           "best_point": -2.5,
           "best_book": "espnbet",
-          "best_price": -115,
+          "best_price": -120,
           "all": [
             "fanduel:-3.5(-106)",
-            "espnbet:-2.5(-115)",
-            "betonlineag:-3(-115)",
+            "espnbet:-2.5(-120)",
             "bovada:-3.5(-103)",
             "draftkings:-3.5(-102)",
             "betrivers:-3(-112)",
@@ -1879,14 +1805,13 @@
           "price": -110
         },
         "best_under": {
-          "point": 42,
-          "book": "betonlineag",
+          "point": 41.5,
+          "book": "fanduel",
           "price": -110
         },
         "all": [
           "fanduel:41.5",
           "espnbet:41.5",
-          "betonlineag:42",
           "bovada:41.5",
           "draftkings:41.5",
           "betrivers:41.5",
@@ -1895,14 +1820,14 @@
       },
       "moneyline": {
         "Minnesota Golden Gophers": {
-          "consensus": 133,
+          "consensus": 135.5,
           "best_price": 148,
           "best_book": "bovada"
         },
         "UCF Knights": {
           "consensus": -158.5,
-          "best_price": -145,
-          "best_book": "espnbet"
+          "best_price": -152,
+          "best_book": "betrivers"
         }
       }
     },
@@ -1911,17 +1836,16 @@
       "kickoff": "2026-12-28T19:00:00Z",
       "away": "Army Black Knights",
       "home": "Virginia Tech Hokies",
-      "books_counted": 7,
+      "books_counted": 6,
       "spreads": {
         "Army Black Knights": {
           "consensus": 3.5,
           "best_point": 3.5,
-          "best_book": "espnbet",
+          "best_book": "draftkings",
           "best_price": -105,
           "all": [
             "fanduel:+3.5(-108)",
-            "espnbet:+3.5(-105)",
-            "betonlineag:+3.5(-110)",
+            "espnbet:+3.5(-115)",
             "draftkings:+3.5(-105)",
             "betrivers:+3.5(-113)",
             "betmgm:+3.5(-108)",
@@ -1931,12 +1855,11 @@
         "Virginia Tech Hokies": {
           "consensus": -3.5,
           "best_point": -3.5,
-          "best_book": "betrivers",
-          "best_price": -109,
+          "best_book": "espnbet",
+          "best_price": -105,
           "all": [
             "fanduel:-3.5(-112)",
-            "espnbet:-3.5(-115)",
-            "betonlineag:-3.5(-110)",
+            "espnbet:-3.5(-105)",
             "draftkings:-3.5(-115)",
             "betrivers:-3.5(-109)",
             "betmgm:-3.5(-110)",
@@ -1959,7 +1882,6 @@
         "all": [
           "fanduel:49.5",
           "espnbet:50.5",
-          "betonlineag:50.5",
           "draftkings:50.5",
           "betrivers:50.5",
           "betmgm:50.5",
@@ -1968,13 +1890,13 @@
       },
       "moneyline": {
         "Army Black Knights": {
-          "consensus": 133.5,
+          "consensus": 131,
           "best_price": 136,
           "best_book": "fanduel"
         },
         "Virginia Tech Hokies": {
           "consensus": -155,
-          "best_price": -155,
+          "best_price": -145,
           "best_book": "espnbet"
         }
       }
@@ -1984,36 +1906,34 @@
       "kickoff": "2026-12-28T22:00:00Z",
       "away": "Duke Blue Devils",
       "home": "Arizona Wildcats",
-      "books_counted": 7,
+      "books_counted": 6,
       "spreads": {
         "Arizona Wildcats": {
-          "consensus": -5.5,
+          "consensus": -4.5,
           "best_point": -4.5,
           "best_book": "bovada",
           "best_price": -108,
           "all": [
-            "fanduel:-5.5(-112)",
-            "espnbet:-5.5(-115)",
-            "betonlineag:-5.5(-115)",
+            "fanduel:-4.5(-115)",
+            "espnbet:-4.5(-110)",
             "bovada:-4.5(-108)",
-            "draftkings:-5.5(-115)",
+            "draftkings:-4.5(-115)",
             "betrivers:-5.5(-113)",
-            "betmgm:-6(-108)"
+            "betmgm:-4.5(-108)"
           ]
         },
         "Duke Blue Devils": {
-          "consensus": 5.5,
-          "best_point": 6,
-          "best_book": "betmgm",
+          "consensus": 4.5,
+          "best_point": 5.5,
+          "best_book": "betrivers",
           "best_price": -110,
           "all": [
-            "fanduel:+5.5(-108)",
-            "espnbet:+5.5(-105)",
-            "betonlineag:+5.5(-105)",
+            "fanduel:+4.5(-105)",
+            "espnbet:+4.5(-110)",
             "bovada:+4.5(-112)",
-            "draftkings:+5.5(-105)",
+            "draftkings:+4.5(-105)",
             "betrivers:+5.5(-110)",
-            "betmgm:+6(-110)"
+            "betmgm:+4.5(-110)"
           ]
         }
       },
@@ -2032,7 +1952,6 @@
         "all": [
           "fanduel:51.5",
           "espnbet:51.5",
-          "betonlineag:51.5",
           "bovada:51",
           "draftkings:51.5",
           "betrivers:51.5",
@@ -2041,12 +1960,12 @@
       },
       "moneyline": {
         "Arizona Wildcats": {
-          "consensus": -205,
-          "best_price": -195,
-          "best_book": "espnbet"
+          "consensus": -198.5,
+          "best_price": -185,
+          "best_book": "betmgm"
         },
         "Duke Blue Devils": {
-          "consensus": 169,
+          "consensus": 165,
           "best_price": 172,
           "best_book": "bovada"
         }
@@ -2057,17 +1976,16 @@
       "kickoff": "2026-12-29T19:00:00Z",
       "away": "East Carolina Pirates",
       "home": "South Carolina Gamecocks",
-      "books_counted": 7,
+      "books_counted": 6,
       "spreads": {
         "East Carolina Pirates": {
           "consensus": 11.5,
           "best_point": 12,
-          "best_book": "betonlineag",
+          "best_book": "betmgm",
           "best_price": -110,
           "all": [
             "fanduel:+11.5(-110)",
-            "espnbet:+11.5(-110)",
-            "betonlineag:+12(-110)",
+            "espnbet:+10.5(-105)",
             "bovada:+11.5(-112)",
             "draftkings:+11.5(-105)",
             "betrivers:+11.5(-110)",
@@ -2076,13 +1994,12 @@
         },
         "South Carolina Gamecocks": {
           "consensus": -11.5,
-          "best_point": -11.5,
-          "best_book": "bovada",
-          "best_price": -108,
+          "best_point": -10.5,
+          "best_book": "espnbet",
+          "best_price": -115,
           "all": [
             "fanduel:-11.5(-110)",
-            "espnbet:-11.5(-110)",
-            "betonlineag:-12(-110)",
+            "espnbet:-10.5(-115)",
             "bovada:-11.5(-108)",
             "draftkings:-11.5(-115)",
             "betrivers:-11.5(-113)",
@@ -2105,7 +2022,6 @@
         "all": [
           "fanduel:45.5",
           "espnbet:45.5",
-          "betonlineag:45.5",
           "bovada:45.5",
           "draftkings:45.5",
           "betrivers:45.5",
@@ -2114,9 +2030,9 @@
       },
       "moneyline": {
         "East Carolina Pirates": {
-          "consensus": 400,
+          "consensus": 395,
           "best_price": 425,
-          "best_book": "espnbet"
+          "best_book": "betmgm"
         },
         "South Carolina Gamecocks": {
           "consensus": -550,
@@ -2130,36 +2046,34 @@
       "kickoff": "2026-12-29T22:30:00Z",
       "away": "Oklahoma State Cowboys",
       "home": "Clemson Tigers",
-      "books_counted": 7,
+      "books_counted": 6,
       "spreads": {
         "Clemson Tigers": {
-          "consensus": 2,
+          "consensus": 2.5,
           "best_point": 2.5,
           "best_book": "fanduel",
-          "best_price": -110,
+          "best_price": -106,
           "all": [
-            "fanduel:+2.5(-110)",
-            "betonlineag:+2(-110)",
+            "fanduel:+2.5(-106)",
             "betrivers:+1.5(-109)",
             "bovada:+2(-108)",
             "draftkings:+2.5(-115)",
-            "espnbet:+2.5(-115)",
-            "betmgm:+2(-108)"
+            "espnbet:+2.5(-110)",
+            "betmgm:+2.5(-110)"
           ]
         },
         "Oklahoma State Cowboys": {
-          "consensus": -2,
+          "consensus": -2.5,
           "best_point": -1.5,
           "best_book": "betrivers",
           "best_price": -113,
           "all": [
-            "fanduel:-2.5(-110)",
-            "betonlineag:-2(-110)",
+            "fanduel:-2.5(-114)",
             "betrivers:-1.5(-113)",
             "bovada:-2(-112)",
             "draftkings:-2.5(-105)",
-            "espnbet:-2.5(-105)",
-            "betmgm:-2(-110)"
+            "espnbet:-2.5(-110)",
+            "betmgm:-2.5(-108)"
           ]
         }
       },
@@ -2177,7 +2091,6 @@
         },
         "all": [
           "fanduel:51.5",
-          "betonlineag:51.5",
           "betrivers:51.5",
           "bovada:52",
           "draftkings:51.5",
@@ -2187,12 +2100,12 @@
       },
       "moneyline": {
         "Clemson Tigers": {
-          "consensus": 108,
-          "best_price": 110,
-          "best_book": "bovada"
+          "consensus": 110,
+          "best_price": 115,
+          "best_book": "espnbet"
         },
         "Oklahoma State Cowboys": {
-          "consensus": -129,
+          "consensus": -130,
           "best_price": -122,
           "best_book": "betrivers"
         }
@@ -2203,7 +2116,7 @@
       "kickoff": "2026-12-30T02:00:00Z",
       "away": "Houston Cougars",
       "home": "Oregon Ducks",
-      "books_counted": 7,
+      "books_counted": 6,
       "spreads": {
         "Houston Cougars": {
           "consensus": 4,
@@ -2213,7 +2126,6 @@
           "all": [
             "fanduel:+3.5(100)",
             "espnbet:+4.5(-115)",
-            "betonlineag:+3.5(-110)",
             "betrivers:+4(-110)",
             "bovada:+4(-110)",
             "draftkings:+4(-112)",
@@ -2223,12 +2135,11 @@
         "Oregon Ducks": {
           "consensus": -4,
           "best_point": -3.5,
-          "best_book": "betonlineag",
-          "best_price": -110,
+          "best_book": "fanduel",
+          "best_price": -120,
           "all": [
             "fanduel:-3.5(-120)",
             "espnbet:-4.5(-105)",
-            "betonlineag:-3.5(-110)",
             "betrivers:-4(-113)",
             "bovada:-4(-110)",
             "draftkings:-4(-108)",
@@ -2251,7 +2162,6 @@
         "all": [
           "fanduel:56.5",
           "espnbet:55.5",
-          "betonlineag:56.5",
           "betrivers:55.5",
           "bovada:56",
           "draftkings:55.5",
@@ -2260,14 +2170,14 @@
       },
       "moneyline": {
         "Houston Cougars": {
-          "consensus": 160,
+          "consensus": 156.5,
           "best_price": 163,
           "best_book": "bovada"
         },
         "Oregon Ducks": {
-          "consensus": -189,
-          "best_price": -186,
-          "best_book": "betrivers"
+          "consensus": -188,
+          "best_price": -185,
+          "best_book": "espnbet"
         }
       }
     },
@@ -2276,7 +2186,7 @@
       "kickoff": "2026-12-30T16:30:00Z",
       "away": "Louisville Cardinals",
       "home": "Auburn Tigers",
-      "books_counted": 7,
+      "books_counted": 6,
       "spreads": {
         "Auburn Tigers": {
           "consensus": -7.5,
@@ -2285,26 +2195,24 @@
           "best_price": -112,
           "all": [
             "fanduel:-7.5(-110)",
-            "espnbet:-7.5(-110)",
-            "betonlineag:-7.5(-110)",
+            "espnbet:-8.5(-105)",
             "betrivers:-7(-112)",
             "bovada:-7.5(-105)",
-            "draftkings:-7.5(-102)",
-            "betmgm:-7.5(-108)"
+            "draftkings:-7(-115)",
+            "betmgm:-7.5(-110)"
           ]
         },
         "Louisville Cardinals": {
           "consensus": 7.5,
-          "best_point": 7.5,
-          "best_book": "fanduel",
-          "best_price": -110,
+          "best_point": 8.5,
+          "best_book": "espnbet",
+          "best_price": -115,
           "all": [
             "fanduel:+7.5(-110)",
-            "espnbet:+7.5(-110)",
-            "betonlineag:+7.5(-110)",
+            "espnbet:+8.5(-115)",
             "betrivers:+7(-112)",
             "bovada:+7.5(-115)",
-            "draftkings:+7.5(-118)",
+            "draftkings:+7(-105)",
             "betmgm:+7.5(-110)"
           ]
         }
@@ -2312,9 +2220,9 @@
       "total": {
         "consensus": 49.5,
         "best_over": {
-          "point": 48.5,
+          "point": 49.5,
           "book": "fanduel",
-          "price": -114
+          "price": -112
         },
         "best_under": {
           "point": 50,
@@ -2322,9 +2230,8 @@
           "price": -110
         },
         "all": [
-          "fanduel:48.5",
+          "fanduel:49.5",
           "espnbet:49.5",
-          "betonlineag:49",
           "betrivers:49.5",
           "bovada:50",
           "draftkings:49.5",
@@ -2333,13 +2240,13 @@
       },
       "moneyline": {
         "Auburn Tigers": {
-          "consensus": -272.5,
+          "consensus": -275,
           "best_price": -265,
           "best_book": "betrivers"
         },
         "Louisville Cardinals": {
-          "consensus": 222.5,
-          "best_price": 240,
+          "consensus": 227.5,
+          "best_price": 245,
           "best_book": "fanduel"
         }
       }
@@ -2349,7 +2256,7 @@
       "kickoff": "2026-12-30T20:00:00Z",
       "away": "Penn State Nittany Lions",
       "home": "Kentucky Wildcats",
-      "books_counted": 7,
+      "books_counted": 6,
       "spreads": {
         "Kentucky Wildcats": {
           "consensus": -3,
@@ -2359,7 +2266,6 @@
           "all": [
             "fanduel:-2.5(-120)",
             "espnbet:-2.5(-120)",
-            "betonlineag:-3(-105)",
             "betrivers:-3(-118)",
             "bovada:-3(-105)",
             "draftkings:-3(-105)",
@@ -2374,7 +2280,6 @@
           "all": [
             "fanduel:+2.5(100)",
             "espnbet:+2.5(100)",
-            "betonlineag:+3(-115)",
             "betrivers:+3(-106)",
             "bovada:+3(-115)",
             "draftkings:+3(-115)",
@@ -2397,7 +2302,6 @@
         "all": [
           "fanduel:46.5",
           "espnbet:46.5",
-          "betonlineag:46.5",
           "betrivers:46.5",
           "bovada:46.5",
           "draftkings:46.5",
@@ -2422,27 +2326,25 @@
       "kickoff": "2026-12-31T00:30:00Z",
       "away": "Miami Hurricanes",
       "home": "Utah Utes",
-      "books_counted": 3,
+      "books_counted": 2,
       "spreads": {
         "Miami Hurricanes": {
-          "consensus": -2.5,
+          "consensus": -2.75,
           "best_point": -2.5,
-          "best_book": "betonlineag",
+          "best_book": "fanduel",
           "best_price": -120,
           "all": [
             "draftkings:-3(-105)",
-            "betonlineag:-2.5(-120)",
             "fanduel:-2.5(-120)"
           ]
         },
         "Utah Utes": {
-          "consensus": 2.5,
+          "consensus": 2.75,
           "best_point": 3,
           "best_book": "draftkings",
           "best_price": -115,
           "all": [
             "draftkings:+3(-115)",
-            "betonlineag:+2.5(100)",
             "fanduel:+2.5(100)"
           ]
         }
@@ -2461,7 +2363,6 @@
         },
         "all": [
           "draftkings:59.5",
-          "betonlineag:60",
           "fanduel:60.5"
         ]
       },
@@ -2483,7 +2384,7 @@
       "kickoff": "2026-12-31T00:30:00Z",
       "away": "Texas Tech Red Raiders",
       "home": "Utah Utes",
-      "books_counted": 3,
+      "books_counted": 2,
       "spreads": {
         "Texas Tech Red Raiders": {
           "consensus": 1.5,
@@ -2492,24 +2393,22 @@
           "best_price": -105,
           "all": [
             "draftkings:+1.5(-105)",
-            "betonlineag:+1.5(-110)",
             "fanduel:+1.5(-106)"
           ]
         },
         "Utah Utes": {
           "consensus": -1.5,
           "best_point": -1.5,
-          "best_book": "betonlineag",
-          "best_price": -110,
+          "best_book": "fanduel",
+          "best_price": -114,
           "all": [
             "draftkings:-1.5(-115)",
-            "betonlineag:-1.5(-110)",
             "fanduel:-1.5(-114)"
           ]
         }
       },
       "total": {
-        "consensus": 61.5,
+        "consensus": 62,
         "best_over": {
           "point": 61.5,
           "book": "draftkings",
@@ -2522,7 +2421,6 @@
         },
         "all": [
           "draftkings:61.5",
-          "betonlineag:61.5",
           "fanduel:62.5"
         ]
       },
@@ -2544,36 +2442,34 @@
       "kickoff": "2026-12-31T17:00:00Z",
       "away": "Florida Gators",
       "home": "Nebraska Cornhuskers",
-      "books_counted": 7,
+      "books_counted": 6,
       "spreads": {
         "Florida Gators": {
           "consensus": -3,
-          "best_point": -3,
-          "best_book": "betonlineag",
-          "best_price": 102,
+          "best_point": -2.5,
+          "best_book": "betmgm",
+          "best_price": -112,
           "all": [
             "fanduel:-3.5(110)",
-            "espnbet:-3.5(100)",
-            "betonlineag:-3(102)",
+            "espnbet:-2.5(-115)",
             "betrivers:-3(-107)",
             "bovada:-3(-105)",
-            "draftkings:-3(-105)",
-            "betmgm:-3(-102)"
+            "draftkings:-3(-102)",
+            "betmgm:-2.5(-112)"
           ]
         },
         "Nebraska Cornhuskers": {
           "consensus": 3,
           "best_point": 3.5,
-          "best_book": "espnbet",
-          "best_price": -120,
+          "best_book": "fanduel",
+          "best_price": -134,
           "all": [
             "fanduel:+3.5(-134)",
-            "espnbet:+3.5(-120)",
-            "betonlineag:+3(-122)",
+            "espnbet:+2.5(-105)",
             "betrivers:+3(-117)",
             "bovada:+3(-115)",
-            "draftkings:+3(-115)",
-            "betmgm:+3(-115)"
+            "draftkings:+3(-118)",
+            "betmgm:+2.5(-105)"
           ]
         }
       },
@@ -2592,7 +2488,6 @@
         "all": [
           "fanduel:47.5",
           "espnbet:47.5",
-          "betonlineag:47.5",
           "betrivers:47.5",
           "bovada:47",
           "draftkings:47.5",
@@ -2602,11 +2497,11 @@
       "moneyline": {
         "Florida Gators": {
           "consensus": -146.5,
-          "best_price": -142,
-          "best_book": "fanduel"
+          "best_price": -140,
+          "best_book": "betmgm"
         },
         "Nebraska Cornhuskers": {
-          "consensus": 122,
+          "consensus": 125,
           "best_price": 130,
           "best_book": "espnbet"
         }
@@ -2617,21 +2512,20 @@
       "kickoff": "2026-12-31T19:00:00Z",
       "away": "SMU Mustangs",
       "home": "UCLA Bruins",
-      "books_counted": 7,
+      "books_counted": 6,
       "spreads": {
         "SMU Mustangs": {
           "consensus": 4.5,
-          "best_point": 5,
-          "best_book": "betmgm",
-          "best_price": -110,
+          "best_point": 4.5,
+          "best_book": "fanduel",
+          "best_price": -105,
           "all": [
             "fanduel:+4.5(-105)",
             "espnbet:+4.5(-110)",
-            "betonlineag:+4.5(-110)",
             "bovada:+4(-110)",
             "draftkings:+4.5(-110)",
             "betrivers:+4.5(-109)",
-            "betmgm:+5(-110)"
+            "betmgm:+4.5(-108)"
           ]
         },
         "UCLA Bruins": {
@@ -2642,11 +2536,10 @@
           "all": [
             "fanduel:-4.5(-115)",
             "espnbet:-4.5(-110)",
-            "betonlineag:-4.5(-110)",
             "bovada:-4(-110)",
             "draftkings:-4.5(-110)",
             "betrivers:-4.5(-114)",
-            "betmgm:-5(-108)"
+            "betmgm:-4.5(-110)"
           ]
         }
       },
@@ -2658,14 +2551,13 @@
           "price": -110
         },
         "best_under": {
-          "point": 49.5,
-          "book": "betonlineag",
+          "point": 49,
+          "book": "bovada",
           "price": -110
         },
         "all": [
           "fanduel:48.5",
           "espnbet:48.5",
-          "betonlineag:49.5",
           "bovada:49",
           "draftkings:48.5",
           "betrivers:48.5",
@@ -2690,36 +2582,34 @@
       "kickoff": "2026-12-31T20:45:00Z",
       "away": "USC Trojans",
       "home": "Ole Miss Rebels",
-      "books_counted": 7,
+      "books_counted": 6,
       "spreads": {
         "Ole Miss Rebels": {
-          "consensus": -1,
-          "best_point": 1.5,
-          "best_book": "fanduel",
-          "best_price": -120,
+          "consensus": -1.25,
+          "best_point": 1,
+          "best_book": "betmgm",
+          "best_price": -108,
           "all": [
-            "fanduel:+1.5(-120)",
+            "fanduel:-1.5(100)",
             "espnbet:-1.5(-105)",
-            "betonlineag:-1(-115)",
             "betrivers:-1(-112)",
             "bovada:-1(-105)",
             "draftkings:-1.5(102)",
-            "betmgm:+1(-112)"
+            "betmgm:+1(-108)"
           ]
         },
         "USC Trojans": {
-          "consensus": 1,
+          "consensus": 1.25,
           "best_point": 1.5,
           "best_book": "espnbet",
           "best_price": -115,
           "all": [
-            "fanduel:-1.5(100)",
+            "fanduel:+1.5(-120)",
             "espnbet:+1.5(-115)",
-            "betonlineag:+1(-105)",
             "betrivers:+1(-112)",
             "bovada:+1(-115)",
             "draftkings:+1.5(-122)",
-            "betmgm:-1(-105)"
+            "betmgm:-1(-110)"
           ]
         }
       },
@@ -2738,7 +2628,6 @@
         "all": [
           "fanduel:58.5",
           "espnbet:58.5",
-          "betonlineag:58.5",
           "betrivers:57.5",
           "bovada:58.5",
           "draftkings:58.5",
@@ -2747,12 +2636,12 @@
       },
       "moneyline": {
         "Ole Miss Rebels": {
-          "consensus": -109,
-          "best_price": -108,
-          "best_book": "bovada"
+          "consensus": -108,
+          "best_price": -105,
+          "best_book": "betmgm"
         },
         "USC Trojans": {
-          "consensus": -110,
+          "consensus": -111,
           "best_price": -105,
           "best_book": "espnbet"
         }
@@ -2763,19 +2652,18 @@
       "kickoff": "2027-01-01T00:30:00Z",
       "away": "Baylor Bears",
       "home": "Missouri Tigers",
-      "books_counted": 7,
+      "books_counted": 6,
       "spreads": {
         "Baylor Bears": {
           "consensus": 2.5,
           "best_point": 2.5,
-          "best_book": "fanduel",
-          "best_price": -105,
+          "best_book": "bovada",
+          "best_price": -108,
           "all": [
-            "fanduel:+2.5(-105)",
-            "espnbet:+2.5(-110)",
-            "betonlineag:+1.5(-110)",
+            "fanduel:+2.5(-114)",
+            "espnbet:+1.5(-110)",
             "bovada:+2.5(-108)",
-            "draftkings:+2.5(-110)",
+            "draftkings:+1.5(-102)",
             "betrivers:+2.5(-110)",
             "betmgm:+2.5(-110)"
           ]
@@ -2783,35 +2671,33 @@
         "Missouri Tigers": {
           "consensus": -2.5,
           "best_point": -1.5,
-          "best_book": "betonlineag",
+          "best_book": "espnbet",
           "best_price": -110,
           "all": [
-            "fanduel:-2.5(-115)",
-            "espnbet:-2.5(-110)",
-            "betonlineag:-1.5(-110)",
+            "fanduel:-2.5(-106)",
+            "espnbet:-1.5(-110)",
             "bovada:-2.5(-112)",
-            "draftkings:-2.5(-110)",
+            "draftkings:-1.5(-118)",
             "betrivers:-2.5(-113)",
             "betmgm:-2.5(-108)"
           ]
         }
       },
       "total": {
-        "consensus": 43.5,
+        "consensus": 43.75,
         "best_over": {
           "point": 43.5,
-          "book": "betonlineag",
-          "price": -110
+          "book": "draftkings",
+          "price": -115
         },
         "best_under": {
           "point": 44.5,
           "book": "fanduel",
-          "price": -115
+          "price": -112
         },
         "all": [
           "fanduel:44.5",
           "espnbet:44.5",
-          "betonlineag:43.5",
           "bovada:44",
           "draftkings:43.5",
           "betrivers:43.5",
@@ -2820,13 +2706,13 @@
       },
       "moneyline": {
         "Baylor Bears": {
-          "consensus": 114.5,
-          "best_price": 120,
-          "best_book": "draftkings"
+          "consensus": 112,
+          "best_price": 117,
+          "best_book": "bovada"
         },
         "Missouri Tigers": {
-          "consensus": -136,
-          "best_price": -134,
+          "consensus": -135,
+          "best_price": -126,
           "best_book": "fanduel"
         }
       }
@@ -2836,16 +2722,15 @@
       "kickoff": "2027-01-01T17:00:00Z",
       "away": "Iowa Hawkeyes",
       "home": "Notre Dame Fighting Irish",
-      "books_counted": 3,
+      "books_counted": 2,
       "spreads": {
         "Iowa Hawkeyes": {
           "consensus": 10.5,
           "best_point": 10.5,
-          "best_book": "betonlineag",
-          "best_price": -115,
+          "best_book": "draftkings",
+          "best_price": -120,
           "all": [
             "draftkings:+10.5(-120)",
-            "betonlineag:+10.5(-115)",
             "fanduel:+10.5(-120)"
           ]
         },
@@ -2856,16 +2741,15 @@
           "best_price": 100,
           "all": [
             "draftkings:-10.5(100)",
-            "betonlineag:-10.5(-105)",
             "fanduel:-10.5(100)"
           ]
         }
       },
       "total": {
-        "consensus": 42.5,
+        "consensus": 43,
         "best_over": {
-          "point": 41.5,
-          "book": "betonlineag",
+          "point": 42.5,
+          "book": "draftkings",
           "price": -110
         },
         "best_under": {
@@ -2875,7 +2759,6 @@
         },
         "all": [
           "draftkings:42.5",
-          "betonlineag:41.5",
           "fanduel:43.5"
         ]
       },
@@ -2897,36 +2780,34 @@
       "kickoff": "2027-01-01T17:00:00Z",
       "away": "Tennessee Volunteers",
       "home": "Notre Dame Fighting Irish",
-      "books_counted": 3,
+      "books_counted": 2,
       "spreads": {
         "Notre Dame Fighting Irish": {
-          "consensus": -7.5,
+          "consensus": -7,
           "best_point": -6.5,
           "best_book": "fanduel",
           "best_price": -120,
           "all": [
             "draftkings:-7.5(-105)",
-            "betonlineag:-7.5(-110)",
             "fanduel:-6.5(-120)"
           ]
         },
         "Tennessee Volunteers": {
-          "consensus": 7.5,
+          "consensus": 7,
           "best_point": 7.5,
-          "best_book": "betonlineag",
-          "best_price": -110,
+          "best_book": "draftkings",
+          "best_price": -115,
           "all": [
             "draftkings:+7.5(-115)",
-            "betonlineag:+7.5(-110)",
             "fanduel:+6.5(100)"
           ]
         }
       },
       "total": {
-        "consensus": 43.5,
+        "consensus": 44,
         "best_over": {
-          "point": 42.5,
-          "book": "betonlineag",
+          "point": 43.5,
+          "book": "fanduel",
           "price": -110
         },
         "best_under": {
@@ -2936,7 +2817,6 @@
         },
         "all": [
           "draftkings:44.5",
-          "betonlineag:42.5",
           "fanduel:43.5"
         ]
       },
@@ -2958,7 +2838,7 @@
       "kickoff": "2027-01-01T21:00:00Z",
       "away": "BYU Cougars",
       "home": "Georgia Bulldogs",
-      "books_counted": 3,
+      "books_counted": 2,
       "spreads": {
         "BYU Cougars": {
           "consensus": 16.5,
@@ -2967,37 +2847,34 @@
           "best_price": 104,
           "all": [
             "draftkings:+16.5(-105)",
-            "betonlineag:+16.5(-110)",
             "fanduel:+16.5(104)"
           ]
         },
         "Georgia Bulldogs": {
           "consensus": -16.5,
           "best_point": -16.5,
-          "best_book": "betonlineag",
-          "best_price": -110,
+          "best_book": "draftkings",
+          "best_price": -115,
           "all": [
             "draftkings:-16.5(-115)",
-            "betonlineag:-16.5(-110)",
             "fanduel:-16.5(-124)"
           ]
         }
       },
       "total": {
-        "consensus": 47.5,
+        "consensus": 47,
         "best_over": {
           "point": 46.5,
           "book": "fanduel",
           "price": -110
         },
         "best_under": {
-          "point": 48.5,
-          "book": "betonlineag",
+          "point": 47.5,
+          "book": "draftkings",
           "price": -110
         },
         "all": [
           "draftkings:47.5",
-          "betonlineag:48.5",
           "fanduel:46.5"
         ]
       },
@@ -3019,7 +2896,7 @@
       "kickoff": "2027-01-01T21:00:00Z",
       "away": "Indiana Hoosiers",
       "home": "Georgia Bulldogs",
-      "books_counted": 3,
+      "books_counted": 2,
       "spreads": {
         "Georgia Bulldogs": {
           "consensus": -13.5,
@@ -3028,24 +2905,22 @@
           "best_price": -110,
           "all": [
             "draftkings:-13.5(-110)",
-            "betonlineag:-14(100)",
             "fanduel:-13.5(-110)"
           ]
         },
         "Indiana Hoosiers": {
           "consensus": 13.5,
-          "best_point": 14,
-          "best_book": "betonlineag",
-          "best_price": -120,
+          "best_point": 13.5,
+          "best_book": "draftkings",
+          "best_price": -110,
           "all": [
             "draftkings:+13.5(-110)",
-            "betonlineag:+14(-120)",
             "fanduel:+13.5(-110)"
           ]
         }
       },
       "total": {
-        "consensus": 45.5,
+        "consensus": 45,
         "best_over": {
           "point": 44.5,
           "book": "fanduel",
@@ -3058,7 +2933,6 @@
         },
         "all": [
           "draftkings:45.5",
-          "betonlineag:45.5",
           "fanduel:44.5"
         ]
       },
@@ -3080,7 +2954,7 @@
       "kickoff": "2027-01-02T01:00:00Z",
       "away": "Boise State Broncos",
       "home": "Wake Forest Demon Deacons",
-      "books_counted": 3,
+      "books_counted": 2,
       "spreads": {
         "Boise State Broncos": {
           "consensus": 15.5,
@@ -3089,28 +2963,26 @@
           "best_price": -110,
           "all": [
             "draftkings:+15.5(-110)",
-            "betonlineag:+14.5(-110)",
             "fanduel:+15.5(-110)"
           ]
         },
         "Wake Forest Demon Deacons": {
           "consensus": -15.5,
-          "best_point": -14.5,
-          "best_book": "betonlineag",
+          "best_point": -15.5,
+          "best_book": "draftkings",
           "best_price": -110,
           "all": [
             "draftkings:-15.5(-110)",
-            "betonlineag:-14.5(-110)",
             "fanduel:-15.5(-110)"
           ]
         }
       },
       "total": {
-        "consensus": 60.5,
+        "consensus": 61,
         "best_over": {
-          "point": 55.5,
-          "book": "betonlineag",
-          "price": -115
+          "point": 60.5,
+          "book": "draftkings",
+          "price": -110
         },
         "best_under": {
           "point": 61.5,
@@ -3119,7 +2991,6 @@
         },
         "all": [
           "draftkings:60.5",
-          "betonlineag:55.5",
           "fanduel:61.5"
         ]
       },
@@ -3141,33 +3012,31 @@
       "kickoff": "2027-01-02T01:00:00Z",
       "away": "Texas Longhorns",
       "home": "Wake Forest Demon Deacons",
-      "books_counted": 3,
+      "books_counted": 2,
       "spreads": {
         "Texas Longhorns": {
-          "consensus": -2.5,
-          "best_point": -2.5,
-          "best_book": "draftkings",
-          "best_price": -110,
+          "consensus": -2,
+          "best_point": -1.5,
+          "best_book": "fanduel",
+          "best_price": -115,
           "all": [
             "draftkings:-2.5(-110)",
-            "betonlineag:-2.5(-115)",
-            "fanduel:-2.5(-114)"
+            "fanduel:-1.5(-115)"
           ]
         },
         "Wake Forest Demon Deacons": {
-          "consensus": 2.5,
+          "consensus": 2,
           "best_point": 2.5,
-          "best_book": "betonlineag",
-          "best_price": -105,
+          "best_book": "draftkings",
+          "best_price": -110,
           "all": [
             "draftkings:+2.5(-110)",
-            "betonlineag:+2.5(-105)",
-            "fanduel:+2.5(-106)"
+            "fanduel:+1.5(-105)"
           ]
         }
       },
       "total": {
-        "consensus": 49.5,
+        "consensus": 49,
         "best_over": {
           "point": 48.5,
           "book": "draftkings",
@@ -3175,23 +3044,22 @@
         },
         "best_under": {
           "point": 49.5,
-          "book": "betonlineag",
+          "book": "fanduel",
           "price": -110
         },
         "all": [
           "draftkings:48.5",
-          "betonlineag:49.5",
           "fanduel:49.5"
         ]
       },
       "moneyline": {
         "Texas Longhorns": {
-          "consensus": -134.5,
-          "best_price": -134,
+          "consensus": -128.5,
+          "best_price": -122,
           "best_book": "fanduel"
         },
         "Wake Forest Demon Deacons": {
-          "consensus": 114,
+          "consensus": 109,
           "best_price": 114,
           "best_book": "draftkings"
         }
@@ -3202,7 +3070,7 @@
       "kickoff": "2027-01-02T17:00:00Z",
       "away": "Oklahoma Sooners",
       "home": "Wisconsin Badgers",
-      "books_counted": 7,
+      "books_counted": 6,
       "spreads": {
         "Oklahoma Sooners": {
           "consensus": -4.5,
@@ -3210,11 +3078,10 @@
           "best_book": "bovada",
           "best_price": -110,
           "all": [
-            "fanduel:-4.5(-108)",
-            "espnbet:-4.5(-110)",
-            "betonlineag:-4.5(-110)",
+            "fanduel:-4.5(-106)",
+            "espnbet:-4.5(-105)",
             "bovada:-4(-110)",
-            "draftkings:-4.5(-110)",
+            "draftkings:-4(-112)",
             "betrivers:-4.5(-113)",
             "betmgm:-4.5(-110)"
           ]
@@ -3225,11 +3092,10 @@
           "best_book": "betmgm",
           "best_price": -108,
           "all": [
-            "fanduel:+4.5(-112)",
-            "espnbet:+4.5(-110)",
-            "betonlineag:+4.5(-110)",
+            "fanduel:+4.5(-114)",
+            "espnbet:+4.5(-115)",
             "bovada:+4(-110)",
-            "draftkings:+4.5(-110)",
+            "draftkings:+4(-108)",
             "betrivers:+4.5(-110)",
             "betmgm:+4.5(-108)"
           ]
@@ -3250,7 +3116,6 @@
         "all": [
           "fanduel:37.5",
           "espnbet:37.5",
-          "betonlineag:37.5",
           "bovada:37.5",
           "draftkings:37.5",
           "betrivers:37.5",
@@ -3259,12 +3124,12 @@
       },
       "moneyline": {
         "Oklahoma Sooners": {
-          "consensus": -217.5,
-          "best_price": -200,
+          "consensus": -210,
+          "best_price": -192,
           "best_book": "fanduel"
         },
         "Wisconsin Badgers": {
-          "consensus": 177.5,
+          "consensus": 172.5,
           "best_price": 185,
           "best_book": "draftkings"
         }
@@ -3275,17 +3140,16 @@
       "kickoff": "2027-01-02T20:30:00Z",
       "away": "Memphis Tigers",
       "home": "Louisiana Tech Bulldogs",
-      "books_counted": 7,
+      "books_counted": 6,
       "spreads": {
         "Louisiana Tech Bulldogs": {
           "consensus": -2.5,
           "best_point": -2.5,
-          "best_book": "fanduel",
+          "best_book": "espnbet",
           "best_price": -110,
           "all": [
-            "fanduel:-2.5(-110)",
+            "fanduel:-2.5(-114)",
             "espnbet:-2.5(-110)",
-            "betonlineag:-2.5(-115)",
             "bovada:-2.5(-115)",
             "draftkings:-2.5(-115)",
             "betrivers:-2.5(-115)",
@@ -3295,12 +3159,11 @@
         "Memphis Tigers": {
           "consensus": 2.5,
           "best_point": 2.5,
-          "best_book": "betonlineag",
+          "best_book": "bovada",
           "best_price": -105,
           "all": [
-            "fanduel:+2.5(-110)",
+            "fanduel:+2.5(-106)",
             "espnbet:+2.5(-110)",
-            "betonlineag:+2.5(-105)",
             "bovada:+2.5(-105)",
             "draftkings:+2.5(-105)",
             "betrivers:+2.5(-108)",
@@ -3323,7 +3186,6 @@
         "all": [
           "fanduel:58.5",
           "espnbet:59.5",
-          "betonlineag:59.5",
           "bovada:59.5",
           "draftkings:59.5",
           "betrivers:59.5",
@@ -3332,7 +3194,7 @@
       },
       "moneyline": {
         "Louisiana Tech Bulldogs": {
-          "consensus": -138.5,
+          "consensus": -139.5,
           "best_price": -130,
           "best_book": "espnbet"
         },
@@ -3348,36 +3210,34 @@
       "kickoff": "2027-01-02T21:30:00Z",
       "away": "Ohio Bobcats",
       "home": "North Dakota State Bison",
-      "books_counted": 7,
+      "books_counted": 6,
       "spreads": {
         "North Dakota State Bison": {
-          "consensus": -10,
+          "consensus": -10.5,
           "best_point": -10,
           "best_book": "betmgm",
-          "best_price": -110,
+          "best_price": -112,
           "all": [
             "fanduel:-10.5(-110)",
             "espnbet:-11.5(-110)",
-            "betonlineag:-10(-115)",
             "bovada:-11(-108)",
-            "draftkings:-10(-112)",
+            "draftkings:-10.5(-108)",
             "betrivers:-10(-115)",
-            "betmgm:-10(-110)"
+            "betmgm:-10(-112)"
           ]
         },
         "Ohio Bobcats": {
-          "consensus": 10,
+          "consensus": 10.5,
           "best_point": 11.5,
           "best_book": "espnbet",
           "best_price": -110,
           "all": [
             "fanduel:+10.5(-110)",
             "espnbet:+11.5(-110)",
-            "betonlineag:+10(-105)",
             "bovada:+11(-112)",
-            "draftkings:+10(-108)",
+            "draftkings:+10.5(-112)",
             "betrivers:+10(-108)",
-            "betmgm:+10(-108)"
+            "betmgm:+10(-105)"
           ]
         }
       },
@@ -3396,7 +3256,6 @@
         "all": [
           "fanduel:44.5",
           "espnbet:44.5",
-          "betonlineag:44.5",
           "bovada:44.5",
           "draftkings:44.5",
           "betrivers:44.5",
@@ -3421,7 +3280,7 @@
       "kickoff": "2027-01-03T00:30:00Z",
       "away": "Iowa State Cyclones",
       "home": "LSU Tigers",
-      "books_counted": 7,
+      "books_counted": 6,
       "spreads": {
         "Iowa State Cyclones": {
           "consensus": 6.5,
@@ -3431,7 +3290,6 @@
           "all": [
             "fanduel:+6.5(-110)",
             "espnbet:+6.5(-105)",
-            "betonlineag:+6.5(-110)",
             "bovada:+6(-108)",
             "draftkings:+6.5(-112)",
             "betrivers:+6.5(-114)",
@@ -3446,7 +3304,6 @@
           "all": [
             "fanduel:-6.5(-110)",
             "espnbet:-6.5(-115)",
-            "betonlineag:-6.5(-110)",
             "bovada:-6(-112)",
             "draftkings:-6.5(-108)",
             "betrivers:-6.5(-109)",
@@ -3455,7 +3312,7 @@
         }
       },
       "total": {
-        "consensus": 52.5,
+        "consensus": 52.25,
         "best_over": {
           "point": 51.5,
           "book": "espnbet",
@@ -3469,7 +3326,6 @@
         "all": [
           "fanduel:52.5",
           "espnbet:51.5",
-          "betonlineag:52.5",
           "bovada:52",
           "draftkings:51.5",
           "betrivers:52.5",
