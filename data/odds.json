@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-11T13:00:06.558Z",
+  "fetched_at": "2026-12-11T18:00:04.869Z",
   "trigger": "scheduled",
   "source": "the-odds-api.com v4",
   "sport": "americanfootball_ncaaf",
@@ -14,43 +14,43 @@
     "bovada",
     "betonlineag"
   ],
-  "requests_remaining": "395",
+  "requests_remaining": "392",
   "game_count": 49,
   "games": [
     {
       "id": "ea19c798fc1f9c5f8c38a3a60be9448f",
       "kickoff": "2026-12-12T20:00:00Z",
-      "away": "Navy Midshipmen",
-      "home": "Army Black Knights",
+      "away": "Army Black Knights",
+      "home": "Navy Midshipmen",
       "books_counted": 7,
       "spreads": {
         "Army Black Knights": {
-          "consensus": 3,
+          "consensus": 2.5,
           "best_point": 3,
-          "best_book": "betonlineag",
-          "best_price": -108,
+          "best_book": "betmgm",
+          "best_price": -115,
           "all": [
-            "draftkings:+3(-115)",
+            "draftkings:+2.5(-102)",
             "fanduel:+2.5(100)",
-            "betrivers:+3(-115)",
+            "betrivers:+2.5(-104)",
             "espnbet:+2.5(100)",
             "betmgm:+3(-115)",
-            "betonlineag:+3(-108)",
+            "betonlineag:+2.5(-105)",
             "bovada:+3(-115)"
           ]
         },
         "Navy Midshipmen": {
-          "consensus": -3,
+          "consensus": -2.5,
           "best_point": -2.5,
-          "best_book": "fanduel",
-          "best_price": -120,
+          "best_book": "betonlineag",
+          "best_price": -115,
           "all": [
-            "draftkings:-3(-105)",
+            "draftkings:-2.5(-118)",
             "fanduel:-2.5(-120)",
-            "betrivers:-3(-108)",
+            "betrivers:-2.5(-120)",
             "espnbet:-2.5(-120)",
             "betmgm:-3(-105)",
-            "betonlineag:-3(-112)",
+            "betonlineag:-2.5(-115)",
             "bovada:-3(-105)"
           ]
         }
@@ -59,18 +59,18 @@
         "consensus": 37,
         "best_over": {
           "point": 36.5,
-          "book": "draftkings",
+          "book": "fanduel",
           "price": -120
         },
         "best_under": {
           "point": 37.5,
-          "book": "betrivers",
-          "price": -115
+          "book": "draftkings",
+          "price": -120
         },
         "all": [
-          "draftkings:36.5",
+          "draftkings:37.5",
           "fanduel:36.5",
-          "betrivers:37.5",
+          "betrivers:36.5",
           "espnbet:37.5",
           "betmgm:37.5",
           "betonlineag:36.5",
@@ -79,13 +79,13 @@
       },
       "moneyline": {
         "Army Black Knights": {
-          "consensus": 124,
+          "consensus": 120,
           "best_price": 132,
-          "best_book": "betonlineag"
+          "best_book": "bovada"
         },
         "Navy Midshipmen": {
-          "consensus": -148,
-          "best_price": -142,
+          "consensus": -145,
+          "best_price": -140,
           "best_book": "fanduel"
         }
       }
@@ -98,33 +98,33 @@
       "books_counted": 7,
       "spreads": {
         "Kennesaw State Owls": {
-          "consensus": 7,
+          "consensus": 6.5,
           "best_point": 7,
           "best_book": "bovada",
           "best_price": -108,
           "all": [
             "fanduel:+6.5(104)",
             "espnbet:+6.5(-105)",
-            "betonlineag:+7(-113)",
+            "betonlineag:+6.5(-105)",
             "betrivers:+6.5(-106)",
             "bovada:+7(-108)",
-            "draftkings:+7(-108)",
-            "betmgm:+7(-108)"
+            "draftkings:+7(-112)",
+            "betmgm:+7(-110)"
           ]
         },
         "Tulsa Golden Hurricane": {
-          "consensus": -7,
+          "consensus": -6.5,
           "best_point": -6.5,
           "best_book": "espnbet",
           "best_price": -115,
           "all": [
             "fanduel:-6.5(-124)",
             "espnbet:-6.5(-115)",
-            "betonlineag:-7(-107)",
+            "betonlineag:-6.5(-115)",
             "betrivers:-6.5(-118)",
             "bovada:-7(-112)",
-            "draftkings:-7(-112)",
-            "betmgm:-7(-110)"
+            "draftkings:-7(-108)",
+            "betmgm:-7(-108)"
           ]
         }
       },
@@ -173,12 +173,12 @@
         "Buffalo Bulls": {
           "consensus": 11.5,
           "best_point": 12,
-          "best_book": "bovada",
-          "best_price": -108,
+          "best_book": "betonlineag",
+          "best_price": -105,
           "all": [
             "fanduel:+11.5(-110)",
-            "espnbet:+11.5(-105)",
-            "betonlineag:+11.5(-110)",
+            "espnbet:+11.5(-110)",
+            "betonlineag:+12(-105)",
             "betrivers:+11.5(-112)",
             "bovada:+12(-108)",
             "draftkings:+11.5(-105)",
@@ -192,8 +192,8 @@
           "best_price": -110,
           "all": [
             "fanduel:-11.5(-110)",
-            "espnbet:-11.5(-115)",
-            "betonlineag:-11.5(-110)",
+            "espnbet:-11.5(-110)",
+            "betonlineag:-12(-115)",
             "betrivers:-11.5(-112)",
             "bovada:-12(-112)",
             "draftkings:-11.5(-115)",
@@ -225,9 +225,9 @@
       },
       "moneyline": {
         "Buffalo Bulls": {
-          "consensus": 350,
-          "best_price": 360,
-          "best_book": "espnbet"
+          "consensus": 345,
+          "best_price": 350,
+          "best_book": "fanduel"
         },
         "North Texas Mean Green": {
           "consensus": -450,
@@ -391,11 +391,11 @@
       "spreads": {
         "Alabama Crimson Tide": {
           "consensus": -13.5,
-          "best_point": -13.5,
+          "best_point": -12.5,
           "best_book": "fanduel",
-          "best_price": -110,
+          "best_price": -114,
           "all": [
-            "fanduel:-13.5(-110)",
+            "fanduel:-12.5(-114)",
             "espnbet:-13.5(-110)",
             "betonlineag:-13.5(-112)",
             "betrivers:-13.5(-110)",
@@ -410,7 +410,7 @@
           "best_book": "bovada",
           "best_price": -105,
           "all": [
-            "fanduel:+13.5(-110)",
+            "fanduel:+12.5(-106)",
             "espnbet:+13.5(-110)",
             "betonlineag:+13.5(-108)",
             "betrivers:+13.5(-113)",
@@ -444,14 +444,14 @@
       },
       "moneyline": {
         "Alabama Crimson Tide": {
-          "consensus": -550,
-          "best_price": -520,
-          "best_book": "draftkings"
+          "consensus": -537.5,
+          "best_price": -500,
+          "best_book": "fanduel"
         },
         "Cincinnati Bearcats": {
           "consensus": 395,
-          "best_price": 420,
-          "best_book": "fanduel"
+          "best_price": 410,
+          "best_book": "bovada"
         }
       }
     },
@@ -464,16 +464,16 @@
       "spreads": {
         "BYU Cougars": {
           "consensus": -1.5,
-          "best_point": -1,
-          "best_book": "bovada",
+          "best_point": -1.5,
+          "best_book": "espnbet",
           "best_price": -110,
           "all": [
             "fanduel:-1.5(-112)",
             "draftkings:-1.5(-115)",
             "betonlineag:-2(-109)",
             "betrivers:-1.5(-113)",
-            "betmgm:-2(-108)",
-            "bovada:-1(-110)",
+            "betmgm:-2(-110)",
+            "bovada:-2(-108)",
             "espnbet:-1.5(-110)"
           ]
         },
@@ -488,7 +488,7 @@
             "betonlineag:+2(-111)",
             "betrivers:+1.5(-110)",
             "betmgm:+2(-110)",
-            "bovada:+1(-110)",
+            "bovada:+2(-112)",
             "espnbet:+1.5(-110)"
           ]
         }
@@ -523,8 +523,8 @@
         },
         "Indiana Hoosiers": {
           "consensus": 105,
-          "best_price": 106,
-          "best_book": "betonlineag"
+          "best_price": 110,
+          "best_book": "bovada"
         }
       }
     },
@@ -545,8 +545,8 @@
             "draftkings:+4(-108)",
             "betonlineag:+4(-105)",
             "betrivers:+4(-112)",
-            "betmgm:+4.5(-112)",
-            "bovada:+4(-110)",
+            "betmgm:+4.5(-110)",
+            "bovada:+4(-108)",
             "espnbet:+4.5(-110)"
           ]
         },
@@ -560,8 +560,8 @@
             "draftkings:-4(-112)",
             "betonlineag:-4(-115)",
             "betrivers:-4(-110)",
-            "betmgm:-4.5(-105)",
-            "bovada:-4(-110)",
+            "betmgm:-4.5(-108)",
+            "bovada:-4(-112)",
             "espnbet:-4.5(-110)"
           ]
         }
@@ -583,7 +583,7 @@
           "draftkings:36.5",
           "betonlineag:37",
           "betrivers:36.5",
-          "betmgm:36.5",
+          "betmgm:37.5",
           "bovada:37",
           "espnbet:37.5"
         ]
@@ -611,15 +611,15 @@
         "Boise State Broncos": {
           "consensus": 20.5,
           "best_point": 20.5,
-          "best_book": "bovada",
-          "best_price": -108,
+          "best_book": "draftkings",
+          "best_price": -110,
           "all": [
             "fanduel:+20.5(-112)",
             "draftkings:+20.5(-110)",
             "betonlineag:+20(-108)",
             "betmgm:+20.5(-110)",
             "betrivers:+20.5(-112)",
-            "bovada:+20.5(-108)",
+            "bovada:+20.5(-110)",
             "espnbet:+20.5(-110)"
           ]
         },
@@ -634,7 +634,7 @@
             "betonlineag:-20(-112)",
             "betmgm:-20.5(-108)",
             "betrivers:-20.5(-112)",
-            "bovada:-20.5(-112)",
+            "bovada:-20.5(-110)",
             "espnbet:-20.5(-110)"
           ]
         }
@@ -669,8 +669,8 @@
         },
         "Texas Longhorns": {
           "consensus": -1450,
-          "best_price": -1400,
-          "best_book": "betmgm"
+          "best_price": -1300,
+          "best_book": "bovada"
         }
       }
     },
@@ -755,33 +755,33 @@
       "books_counted": 7,
       "spreads": {
         "Appalachian State Mountaineers": {
-          "consensus": -3,
-          "best_point": -3,
-          "best_book": "draftkings",
-          "best_price": -115,
+          "consensus": -3.5,
+          "best_point": -3.5,
+          "best_book": "betrivers",
+          "best_price": -104,
           "all": [
-            "fanduel:-3.5(-104)",
-            "espnbet:-3.5(100)",
-            "betonlineag:-3(-116)",
+            "fanduel:-3.5(-112)",
+            "espnbet:-3.5(-105)",
+            "betonlineag:-3.5(-110)",
             "betrivers:-3.5(-104)",
-            "bovada:-3(-117)",
-            "draftkings:-3(-115)",
-            "betmgm:-3(-118)"
+            "bovada:-3.5(-105)",
+            "draftkings:-3.5(-105)",
+            "betmgm:-3.5(-108)"
           ]
         },
         "Middle Tennessee Blue Raiders": {
-          "consensus": 3,
+          "consensus": 3.5,
           "best_point": 3.5,
           "best_book": "fanduel",
-          "best_price": -116,
+          "best_price": -108,
           "all": [
-            "fanduel:+3.5(-116)",
-            "espnbet:+3.5(-120)",
-            "betonlineag:+3(-104)",
+            "fanduel:+3.5(-108)",
+            "espnbet:+3.5(-115)",
+            "betonlineag:+3.5(-110)",
             "betrivers:+3.5(-121)",
-            "bovada:+3(-103)",
-            "draftkings:+3(-105)",
-            "betmgm:+3(-102)"
+            "bovada:+3.5(-115)",
+            "draftkings:+3.5(-115)",
+            "betmgm:+3.5(-112)"
           ]
         }
       },
@@ -793,29 +793,29 @@
           "price": -110
         },
         "best_under": {
-          "point": 53.5,
-          "book": "draftkings",
-          "price": -115
+          "point": 53,
+          "book": "bovada",
+          "price": -110
         },
         "all": [
           "fanduel:52.5",
           "espnbet:52.5",
-          "betonlineag:53",
+          "betonlineag:52.5",
           "betrivers:52.5",
           "bovada:53",
-          "draftkings:53.5",
+          "draftkings:52.5",
           "betmgm:52.5"
         ]
       },
       "moneyline": {
         "Appalachian State Mountaineers": {
-          "consensus": -166,
-          "best_price": -155,
+          "consensus": -175,
+          "best_price": -165,
           "best_book": "espnbet"
         },
         "Middle Tennessee Blue Raiders": {
-          "consensus": 137.5,
-          "best_price": 145,
+          "consensus": 145,
+          "best_price": 150,
           "best_book": "bovada"
         }
       }
@@ -1047,15 +1047,15 @@
           "consensus": 5,
           "best_point": 5.5,
           "best_book": "bovada",
-          "best_price": -110,
+          "best_price": -108,
           "all": [
             "fanduel:+4.5(-108)",
             "espnbet:+4.5(-105)",
             "betonlineag:+5(-110)",
             "betrivers:+4(-109)",
-            "bovada:+5.5(-110)",
+            "bovada:+5.5(-108)",
             "draftkings:+5.5(-115)",
-            "betmgm:+5(-110)"
+            "betmgm:+5(-108)"
           ]
         },
         "Washington Huskies": {
@@ -1068,9 +1068,9 @@
             "espnbet:-4.5(-115)",
             "betonlineag:-5(-110)",
             "betrivers:-4(-114)",
-            "bovada:-5.5(-110)",
+            "bovada:-5.5(-112)",
             "draftkings:-5.5(-105)",
-            "betmgm:-5(-108)"
+            "betmgm:-5(-110)"
           ]
         }
       },
@@ -1099,7 +1099,7 @@
       "moneyline": {
         "Arizona State Sun Devils": {
           "consensus": 170,
-          "best_price": 180,
+          "best_price": 185,
           "best_book": "bovada"
         },
         "Washington Huskies": {
@@ -1126,9 +1126,9 @@
             "espnbet:+2.5(-105)",
             "betonlineag:+3(-115)",
             "betrivers:+1.5(-110)",
-            "bovada:+2.5(-105)",
+            "bovada:+2.5(-108)",
             "draftkings:+2.5(-105)",
-            "betmgm:+3(-118)"
+            "betmgm:+2.5(-105)"
           ]
         },
         "Louisiana Ragin Cajuns": {
@@ -1141,9 +1141,9 @@
             "espnbet:-2.5(-115)",
             "betonlineag:-3(-105)",
             "betrivers:-1.5(-112)",
-            "bovada:-2.5(-115)",
+            "bovada:-2.5(-112)",
             "draftkings:-2.5(-115)",
-            "betmgm:-3(-102)"
+            "betmgm:-2.5(-112)"
           ]
         }
       },
@@ -1157,7 +1157,7 @@
         "best_under": {
           "point": 51,
           "book": "bovada",
-          "price": -105
+          "price": -108
         },
         "all": [
           "fanduel:50.5",
@@ -1171,9 +1171,9 @@
       },
       "moneyline": {
         "Jacksonville State Gamecocks": {
-          "consensus": 114.5,
-          "best_price": 117,
-          "best_book": "bovada"
+          "consensus": 112,
+          "best_price": 115,
+          "best_book": "espnbet"
         },
         "Louisiana Ragin Cajuns": {
           "consensus": -135,
@@ -1192,16 +1192,16 @@
         "Air Force Falcons": {
           "consensus": -7.5,
           "best_point": -7.5,
-          "best_book": "draftkings",
-          "best_price": -105,
+          "best_book": "espnbet",
+          "best_price": -110,
           "all": [
-            "fanduel:-7.5(-110)",
+            "fanduel:-7.5(-115)",
             "espnbet:-7.5(-110)",
             "betonlineag:-7.5(-110)",
             "bovada:-8(-108)",
-            "draftkings:-7.5(-105)",
+            "draftkings:-7.5(-112)",
             "betrivers:-7.5(-110)",
-            "betmgm:-7.5(-108)"
+            "betmgm:-7.5(-110)"
           ]
         },
         "UTSA Roadrunners": {
@@ -1210,13 +1210,13 @@
           "best_book": "bovada",
           "best_price": -112,
           "all": [
-            "fanduel:+7.5(-110)",
+            "fanduel:+7.5(-105)",
             "espnbet:+7.5(-110)",
             "betonlineag:+7.5(-110)",
             "bovada:+8(-112)",
-            "draftkings:+7.5(-115)",
+            "draftkings:+7.5(-108)",
             "betrivers:+7.5(-113)",
-            "betmgm:+7.5(-110)"
+            "betmgm:+7.5(-108)"
           ]
         }
       },
@@ -1245,8 +1245,8 @@
       "moneyline": {
         "Air Force Falcons": {
           "consensus": -302.5,
-          "best_price": -285,
-          "best_book": "fanduel"
+          "best_price": -290,
+          "best_book": "espnbet"
         },
         "UTSA Roadrunners": {
           "consensus": 240,
@@ -1469,7 +1469,7 @@
         },
         "Wyoming Cowboys": {
           "consensus": -137,
-          "best_price": -125,
+          "best_price": -130,
           "best_book": "espnbet"
         }
       }
@@ -1732,7 +1732,7 @@
         }
       },
       "total": {
-        "consensus": 48.5,
+        "consensus": 48,
         "best_over": {
           "point": 47.5,
           "book": "fanduel",
@@ -1750,7 +1750,7 @@
           "bovada:48",
           "draftkings:48.5",
           "betrivers:48.5",
-          "betmgm:48.5"
+          "betmgm:47.5"
         ]
       },
       "moneyline": {
@@ -1853,7 +1853,7 @@
           "best_price": -110,
           "all": [
             "fanduel:+3.5(-120)",
-            "espnbet:+2.5(-105)",
+            "espnbet:+2.5(100)",
             "betonlineag:+3.5(-110)",
             "bovada:+3.5(-117)",
             "draftkings:+3.5(-112)",
@@ -1865,10 +1865,10 @@
           "consensus": -3.5,
           "best_point": -2.5,
           "best_book": "espnbet",
-          "best_price": -115,
+          "best_price": -120,
           "all": [
             "fanduel:-3.5(100)",
-            "espnbet:-2.5(-115)",
+            "espnbet:-2.5(-120)",
             "betonlineag:-3.5(-110)",
             "bovada:-3.5(-103)",
             "draftkings:-3.5(-108)",
@@ -2136,24 +2136,25 @@
       "kickoff": "2026-12-29T22:30:00Z",
       "away": "Oklahoma State Cowboys",
       "home": "Clemson Tigers",
-      "books_counted": 6,
+      "books_counted": 7,
       "spreads": {
         "Clemson Tigers": {
-          "consensus": 0.75,
-          "best_point": 2.5,
+          "consensus": 0.5,
+          "best_point": 1.5,
           "best_book": "betmgm",
-          "best_price": -110,
+          "best_price": -108,
           "all": [
             "fanduel:-1.5(-105)",
             "betonlineag:+1(-115)",
             "betrivers:+0.5(-115)",
+            "bovada:-1.5(-105)",
             "draftkings:+1.5(-130)",
             "espnbet:-1.5(100)",
-            "betmgm:+2.5(-110)"
+            "betmgm:+1.5(-108)"
           ]
         },
         "Oklahoma State Cowboys": {
-          "consensus": -0.75,
+          "consensus": -0.5,
           "best_point": 1.5,
           "best_book": "fanduel",
           "best_price": -115,
@@ -2161,9 +2162,10 @@
             "fanduel:+1.5(-115)",
             "betonlineag:-1(-105)",
             "betrivers:-0.5(-108)",
+            "bovada:+1.5(-115)",
             "draftkings:-1.5(110)",
             "espnbet:+1.5(-120)",
-            "betmgm:-2.5(-108)"
+            "betmgm:-1.5(-110)"
           ]
         }
       },
@@ -2175,27 +2177,28 @@
           "price": -115
         },
         "best_under": {
-          "point": 52,
-          "book": "betonlineag",
-          "price": -110
+          "point": 52.5,
+          "book": "espnbet",
+          "price": -115
         },
         "all": [
           "fanduel:51.5",
           "betonlineag:52",
           "betrivers:51.5",
+          "bovada:51.5",
           "draftkings:51.5",
-          "espnbet:51.5",
+          "espnbet:52.5",
           "betmgm:51.5"
         ]
       },
       "moneyline": {
         "Clemson Tigers": {
-          "consensus": -110,
-          "best_price": 110,
+          "consensus": -110.5,
+          "best_price": 100,
           "best_book": "betmgm"
         },
         "Oklahoma State Cowboys": {
-          "consensus": -110,
+          "consensus": -109,
           "best_price": -107,
           "best_book": "betrivers"
         }
@@ -2288,25 +2291,25 @@
           "best_price": -112,
           "all": [
             "fanduel:-7.5(-116)",
-            "espnbet:-8.5(-110)",
+            "espnbet:-7.5(-110)",
             "betonlineag:-7.5(-105)",
             "betrivers:-7(-112)",
-            "bovada:-7(-115)",
+            "bovada:-7.5(-105)",
             "draftkings:-7.5(-105)",
-            "betmgm:-7.5(-108)"
+            "betmgm:-7.5(-110)"
           ]
         },
         "Louisville Cardinals": {
           "consensus": 7.5,
-          "best_point": 8.5,
-          "best_book": "espnbet",
-          "best_price": -110,
+          "best_point": 7.5,
+          "best_book": "fanduel",
+          "best_price": -104,
           "all": [
             "fanduel:+7.5(-104)",
-            "espnbet:+8.5(-110)",
+            "espnbet:+7.5(-110)",
             "betonlineag:+7.5(-115)",
             "betrivers:+7(-112)",
-            "bovada:+7(-105)",
+            "bovada:+7.5(-115)",
             "draftkings:+7.5(-115)",
             "betmgm:+7.5(-110)"
           ]
@@ -2336,13 +2339,13 @@
       },
       "moneyline": {
         "Auburn Tigers": {
-          "consensus": -272.5,
+          "consensus": -275,
           "best_price": -265,
           "best_book": "betrivers"
         },
         "Louisville Cardinals": {
-          "consensus": 222.5,
-          "best_price": 255,
+          "consensus": 225,
+          "best_price": 250,
           "best_book": "fanduel"
         }
       }
@@ -2556,7 +2559,7 @@
           "best_price": -112,
           "all": [
             "fanduel:-2.5(-128)",
-            "espnbet:-3.5(-105)",
+            "espnbet:-2.5(-120)",
             "betonlineag:-3(-103)",
             "betrivers:-3(-107)",
             "bovada:-3(-105)",
@@ -2566,12 +2569,12 @@
         },
         "Nebraska Cornhuskers": {
           "consensus": 3,
-          "best_point": 3.5,
-          "best_book": "espnbet",
+          "best_point": 3,
+          "best_book": "bovada",
           "best_price": -115,
           "all": [
             "fanduel:+2.5(104)",
-            "espnbet:+3.5(-115)",
+            "espnbet:+2.5(100)",
             "betonlineag:+3(-117)",
             "betrivers:+3(-117)",
             "bovada:+3(-115)",
@@ -2604,14 +2607,14 @@
       },
       "moneyline": {
         "Florida Gators": {
-          "consensus": -149,
+          "consensus": -146.5,
           "best_price": -140,
           "best_book": "betmgm"
         },
         "Nebraska Cornhuskers": {
-          "consensus": 126,
+          "consensus": 124.5,
           "best_price": 130,
-          "best_book": "espnbet"
+          "best_book": "bovada"
         }
       }
     },
@@ -2771,29 +2774,29 @@
         "Baylor Bears": {
           "consensus": 3.5,
           "best_point": 3.5,
-          "best_book": "betonlineag",
-          "best_price": -105,
+          "best_book": "fanduel",
+          "best_price": -110,
           "all": [
             "fanduel:+3.5(-110)",
-            "espnbet:+3.5(-110)",
-            "betonlineag:+3.5(-105)",
-            "bovada:+3.5(-115)",
-            "draftkings:+3.5(-110)",
+            "espnbet:+3.5(-115)",
+            "betonlineag:+3.5(-114)",
+            "bovada:+3(-105)",
+            "draftkings:+3.5(-112)",
             "betrivers:+3.5(-114)",
             "betmgm:+3.5(-120)"
           ]
         },
         "Missouri Tigers": {
           "consensus": -3.5,
-          "best_point": -3.5,
-          "best_book": "betmgm",
-          "best_price": 100,
+          "best_point": -3,
+          "best_book": "bovada",
+          "best_price": -115,
           "all": [
             "fanduel:-3.5(-110)",
-            "espnbet:-3.5(-110)",
-            "betonlineag:-3.5(-115)",
-            "bovada:-3.5(-105)",
-            "draftkings:-3.5(-110)",
+            "espnbet:-3.5(-105)",
+            "betonlineag:-3.5(-106)",
+            "bovada:-3(-115)",
+            "draftkings:-3.5(-108)",
             "betrivers:-3.5(-109)",
             "betmgm:-3.5(100)"
           ]
@@ -2823,14 +2826,14 @@
       },
       "moneyline": {
         "Baylor Bears": {
-          "consensus": 144,
-          "best_price": 150,
-          "best_book": "draftkings"
+          "consensus": 138,
+          "best_price": 145,
+          "best_book": "betmgm"
         },
         "Missouri Tigers": {
-          "consensus": -172.5,
-          "best_price": -168,
-          "best_book": "bovada"
+          "consensus": -166,
+          "best_price": -155,
+          "best_book": "espnbet"
         }
       }
     },
@@ -3093,18 +3096,18 @@
           "all": [
             "draftkings:+14(-110)",
             "betonlineag:+14.5(-110)",
-            "fanduel:+13.5(-106)"
+            "fanduel:+13.5(-115)"
           ]
         },
         "Wake Forest Demon Deacons": {
           "consensus": -14,
           "best_point": -13.5,
           "best_book": "fanduel",
-          "best_price": -114,
+          "best_price": -105,
           "all": [
             "draftkings:-14(-110)",
             "betonlineag:-14.5(-110)",
-            "fanduel:-13.5(-114)"
+            "fanduel:-13.5(-105)"
           ]
         }
       },
@@ -3128,13 +3131,13 @@
       },
       "moneyline": {
         "Boise State Broncos": {
-          "consensus": 400,
+          "consensus": 392.5,
           "best_price": 410,
           "best_book": "draftkings"
         },
         "Wake Forest Demon Deacons": {
-          "consensus": -535,
-          "best_price": -520,
+          "consensus": -520,
+          "best_price": -490,
           "best_book": "fanduel"
         }
       }
@@ -3147,25 +3150,25 @@
       "books_counted": 3,
       "spreads": {
         "Texas Longhorns": {
-          "consensus": -3,
+          "consensus": -3.5,
           "best_point": -3,
-          "best_book": "betonlineag",
-          "best_price": -108,
+          "best_book": "draftkings",
+          "best_price": -115,
           "all": [
             "draftkings:-3(-115)",
-            "betonlineag:-3(-108)",
-            "fanduel:-3.5(104)"
+            "betonlineag:-3.5(-110)",
+            "fanduel:-3.5(-120)"
           ]
         },
         "Wake Forest Demon Deacons": {
-          "consensus": 3,
+          "consensus": 3.5,
           "best_point": 3.5,
           "best_book": "fanduel",
-          "best_price": -124,
+          "best_price": 100,
           "all": [
             "draftkings:+3(-105)",
-            "betonlineag:+3(-112)",
-            "fanduel:+3.5(-124)"
+            "betonlineag:+3.5(-110)",
+            "fanduel:+3.5(100)"
           ]
         }
       },
@@ -3189,14 +3192,14 @@
       },
       "moneyline": {
         "Texas Longhorns": {
-          "consensus": -152.5,
-          "best_price": -150,
-          "best_book": "fanduel"
+          "consensus": -171.5,
+          "best_price": -155,
+          "best_book": "draftkings"
         },
         "Wake Forest Demon Deacons": {
-          "consensus": 128,
-          "best_price": 130,
-          "best_book": "draftkings"
+          "consensus": 142.5,
+          "best_price": 155,
+          "best_book": "fanduel"
         }
       }
     },
@@ -3281,42 +3284,42 @@
       "books_counted": 7,
       "spreads": {
         "Louisiana Tech Bulldogs": {
-          "consensus": -1.5,
-          "best_point": -1,
+          "consensus": 1.5,
+          "best_point": 2,
           "best_book": "bovada",
           "best_price": -112,
           "all": [
-            "fanduel:-1.5(-104)",
-            "espnbet:-1.5(-105)",
-            "betonlineag:-1(-115)",
-            "bovada:-1(-112)",
-            "draftkings:-1.5(-105)",
-            "betrivers:-2(-104)",
-            "betmgm:-2(-108)"
+            "fanduel:+1.5(-110)",
+            "espnbet:+1.5(-110)",
+            "betonlineag:+1(-105)",
+            "bovada:+2(-112)",
+            "draftkings:+1.5(-110)",
+            "betrivers:-2(106)",
+            "betmgm:+1(-108)"
           ]
         },
         "Memphis Tigers": {
-          "consensus": 1.5,
+          "consensus": -1.5,
           "best_point": 2,
-          "best_book": "betmgm",
-          "best_price": -110,
+          "best_book": "betrivers",
+          "best_price": -132,
           "all": [
-            "fanduel:+1.5(-116)",
-            "espnbet:+1.5(-115)",
-            "betonlineag:+1(-105)",
-            "bovada:+1(-108)",
-            "draftkings:+1.5(-115)",
-            "betrivers:+2(-121)",
-            "betmgm:+2(-110)"
+            "fanduel:-1.5(-110)",
+            "espnbet:-1.5(-110)",
+            "betonlineag:-1(-115)",
+            "bovada:-2(-108)",
+            "draftkings:-1.5(-110)",
+            "betrivers:+2(-132)",
+            "betmgm:-1(-110)"
           ]
         }
       },
       "total": {
         "consensus": 59.5,
         "best_over": {
-          "point": 59.5,
-          "book": "fanduel",
-          "price": -110
+          "point": 58.5,
+          "book": "bovada",
+          "price": -112
         },
         "best_under": {
           "point": 59.5,
@@ -3327,7 +3330,7 @@
           "fanduel:59.5",
           "espnbet:59.5",
           "betonlineag:59.5",
-          "bovada:59.5",
+          "bovada:58.5",
           "draftkings:59.5",
           "betrivers:59.5",
           "betmgm:59.5"
@@ -3335,14 +3338,14 @@
       },
       "moneyline": {
         "Louisiana Tech Bulldogs": {
-          "consensus": -120,
-          "best_price": -113,
-          "best_book": "fanduel"
+          "consensus": 1.5,
+          "best_price": 107,
+          "best_book": "bovada"
         },
         "Memphis Tigers": {
-          "consensus": -1.5,
-          "best_price": 105,
-          "best_book": "betmgm"
+          "consensus": -120,
+          "best_price": -113,
+          "best_book": "betrivers"
         }
       }
     },
