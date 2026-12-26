@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-26T23:00:05.475Z",
+  "fetched_at": "2026-12-26T23:50:06.146Z",
   "trigger": "scheduled",
   "source": "the-odds-api.com v4",
   "sport": "americanfootball_ncaaf",
@@ -14,7 +14,7 @@
     "bovada",
     "betonlineag"
   ],
-  "requests_remaining": "224",
+  "requests_remaining": "221",
   "game_count": 30,
   "games": [
     {
@@ -22,67 +22,46 @@
       "kickoff": "2026-12-26T20:36:34Z",
       "away": "Illinois Fighting Illini",
       "home": "North Carolina Tar Heels",
-      "books_counted": 5,
+      "books_counted": 2,
       "spreads": {
         "Illinois Fighting Illini": {
-          "consensus": -20.5,
-          "best_point": -16,
-          "best_book": "bovada",
-          "best_price": -115,
+          "consensus": -21.5,
+          "best_point": -21.5,
+          "best_book": "fanduel",
+          "best_price": 1200,
           "all": [
-            "fanduel:-20.5(-128)",
-            "espnbet:-20.5(-115)",
-            "bovada:-16(-115)",
-            "draftkings:-19.5(-116)",
-            "betmgm:-20.5(-112)"
+            "fanduel:-21.5(1200)",
+            "draftkings:-21.5(820)"
           ]
         },
         "North Carolina Tar Heels": {
-          "consensus": 20.5,
-          "best_point": 20.5,
-          "best_book": "fanduel",
-          "best_price": -104,
+          "consensus": 21.5,
+          "best_point": 21.5,
+          "best_book": "draftkings",
+          "best_price": -1820,
           "all": [
-            "fanduel:+20.5(-104)",
-            "espnbet:+20.5(-115)",
-            "bovada:+16(-115)",
-            "draftkings:+19.5(-115)",
-            "betmgm:+20.5(-118)"
+            "fanduel:+21.5(-5000)",
+            "draftkings:+21.5(-1820)"
           ]
         }
       },
       "total": {
-        "consensus": 45.5,
+        "consensus": 49.5,
         "best_over": {
-          "point": 44.5,
+          "point": 49.5,
           "book": "fanduel",
-          "price": -108
+          "price": 880
         },
         "best_under": {
-          "point": 48.5,
-          "book": "bovada",
-          "price": -120
+          "point": 49.5,
+          "book": "fanduel",
+          "price": -3000
         },
         "all": [
-          "fanduel:44.5",
-          "espnbet:45.5",
-          "bovada:48.5",
-          "draftkings:45.5",
-          "betmgm:45.5"
+          "fanduel:49.5"
         ]
       },
-      "moneyline": {
-        "Illinois Fighting Illini": {
-          "consensus": -50000,
-          "best_price": -50000,
-          "best_book": "fanduel"
-        },
-        "North Carolina Tar Heels": {
-          "consensus": 3300,
-          "best_price": 3500,
-          "best_book": "fanduel"
-        }
-      }
+      "moneyline": {}
     },
     {
       "id": "68a4f15bd92b2fba6805710e62db9180",
@@ -92,62 +71,60 @@
       "books_counted": 5,
       "spreads": {
         "Central Michigan Chippewas": {
-          "consensus": 2.5,
-          "best_point": 2.5,
-          "best_book": "draftkings",
-          "best_price": -103,
+          "consensus": 3,
+          "best_point": 3.5,
+          "best_book": "betmgm",
+          "best_price": -120,
           "all": [
-            "fanduel:+1.5(102)",
-            "espnbet:+2.5(-110)",
+            "fanduel:+2.5(102)",
             "bovada:+2.5(-105)",
-            "draftkings:+2.5(-103)",
-            "betmgm:+2.5(-108)"
+            "draftkings:+3.5(-129)",
+            "betmgm:+3.5(-120)"
           ]
         },
         "Marshall Thundering Herd": {
-          "consensus": -2.5,
-          "best_point": -1.5,
-          "best_book": "fanduel",
-          "best_price": -136,
+          "consensus": -3,
+          "best_point": -2.5,
+          "best_book": "bovada",
+          "best_price": -125,
           "all": [
-            "fanduel:-1.5(-136)",
-            "espnbet:-2.5(-120)",
+            "fanduel:-2.5(-136)",
             "bovada:-2.5(-125)",
-            "draftkings:-2.5(-129)",
-            "betmgm:-2.5(-125)"
+            "draftkings:-3.5(-103)",
+            "betmgm:-3.5(-108)"
           ]
         }
       },
       "total": {
-        "consensus": 44.5,
+        "consensus": 55,
         "best_over": {
-          "point": 44.5,
-          "book": "fanduel",
-          "price": -125
+          "point": 54.5,
+          "book": "espnbet",
+          "price": -130
         },
         "best_under": {
-          "point": 45.5,
-          "book": "bovada",
-          "price": -115
+          "point": 55.5,
+          "book": "fanduel",
+          "price": -132
         },
         "all": [
-          "fanduel:44.5",
-          "espnbet:44.5",
-          "bovada:45.5",
-          "draftkings:44.5",
-          "betmgm:45.5"
+          "fanduel:55.5",
+          "espnbet:54.5",
+          "bovada:55",
+          "draftkings:54.5",
+          "betmgm:55.5"
         ]
       },
       "moneyline": {
         "Central Michigan Chippewas": {
-          "consensus": 114,
-          "best_price": 117,
-          "best_book": "draftkings"
+          "consensus": 129,
+          "best_price": 140,
+          "best_book": "betmgm"
         },
         "Marshall Thundering Herd": {
-          "consensus": -146,
-          "best_price": -140,
-          "best_book": "espnbet"
+          "consensus": -172,
+          "best_price": -155,
+          "best_book": "bovada"
         }
       }
     },
@@ -161,31 +138,31 @@
         "Minnesota Golden Gophers": {
           "consensus": 3,
           "best_point": 3.5,
-          "best_book": "betrivers",
-          "best_price": -115,
+          "best_book": "bovada",
+          "best_price": -117,
           "all": [
             "fanduel:+3.5(-120)",
             "espnbet:+3.5(-120)",
-            "betonlineag:+3(-104)",
-            "bovada:+3(-112)",
-            "draftkings:+3(-105)",
-            "betrivers:+3.5(-115)",
+            "betonlineag:+3(-103)",
+            "bovada:+3.5(-117)",
+            "draftkings:+3(-102)",
+            "betrivers:+3(-107)",
             "betmgm:+3(-102)"
           ]
         },
         "UCF Knights": {
           "consensus": -3,
           "best_point": -3,
-          "best_book": "bovada",
-          "best_price": -108,
+          "best_book": "betrivers",
+          "best_price": -114,
           "all": [
             "fanduel:-3.5(100)",
             "espnbet:-3.5(100)",
-            "betonlineag:-3(-116)",
-            "bovada:-3(-108)",
-            "draftkings:-3(-115)",
-            "betrivers:-3.5(-108)",
-            "betmgm:-3(-115)"
+            "betonlineag:-3(-117)",
+            "bovada:-3.5(-103)",
+            "draftkings:-3(-118)",
+            "betrivers:-3(-114)",
+            "betmgm:-3(-118)"
           ]
         }
       },
@@ -197,15 +174,15 @@
           "price": -112
         },
         "best_under": {
-          "point": 42.5,
-          "book": "espnbet",
-          "price": -110
+          "point": 42,
+          "book": "bovada",
+          "price": -112
         },
         "all": [
           "fanduel:41.5",
-          "espnbet:42.5",
+          "espnbet:41.5",
           "betonlineag:41.5",
-          "bovada:41.5",
+          "bovada:42",
           "draftkings:41.5",
           "betrivers:41.5",
           "betmgm:41.5"
@@ -214,11 +191,11 @@
       "moneyline": {
         "Minnesota Golden Gophers": {
           "consensus": 140,
-          "best_price": 145,
-          "best_book": "betrivers"
+          "best_price": 148,
+          "best_book": "bovada"
         },
         "UCF Knights": {
-          "consensus": -160,
+          "consensus": -165,
           "best_price": -156,
           "best_book": "fanduel"
         }
@@ -238,7 +215,7 @@
           "best_price": -105,
           "all": [
             "fanduel:+1.5(-105)",
-            "espnbet:+1.5(-105)",
+            "espnbet:+1.5(-110)",
             "betonlineag:+1.5(-107)",
             "draftkings:+1.5(-110)",
             "betrivers:+1.5(-114)",
@@ -253,7 +230,7 @@
           "best_price": -108,
           "all": [
             "fanduel:-1.5(-115)",
-            "espnbet:-1.5(-115)",
+            "espnbet:-1.5(-110)",
             "betonlineag:-1.5(-113)",
             "draftkings:-1.5(-110)",
             "betrivers:-1.5(-109)",
@@ -286,14 +263,14 @@
       },
       "moneyline": {
         "Army Black Knights": {
-          "consensus": 102,
+          "consensus": 100,
           "best_price": 106,
           "best_book": "fanduel"
         },
         "Virginia Tech Hokies": {
           "consensus": -122,
           "best_price": -120,
-          "best_book": "draftkings"
+          "best_book": "espnbet"
         }
       }
     },
@@ -510,7 +487,7 @@
           "best_book": "bovada"
         },
         "Oklahoma State Cowboys": {
-          "consensus": 115,
+          "consensus": 114,
           "best_price": 118,
           "best_book": "fanduel"
         }
@@ -526,16 +503,16 @@
         "Houston Cougars": {
           "consensus": 3,
           "best_point": 3.5,
-          "best_book": "fanduel",
-          "best_price": -120,
+          "best_book": "espnbet",
+          "best_price": -115,
           "all": [
             "fanduel:+3.5(-120)",
-            "espnbet:+3.5(-120)",
+            "espnbet:+3.5(-115)",
             "betonlineag:+3(-105)",
             "betrivers:+3(-107)",
-            "bovada:+3(-103)",
-            "draftkings:+3(-105)",
-            "betmgm:+3(-105)"
+            "bovada:+3.5(-117)",
+            "draftkings:+3(-102)",
+            "betmgm:+3(-102)"
           ]
         },
         "Oregon Ducks": {
@@ -545,17 +522,17 @@
           "best_price": -115,
           "all": [
             "fanduel:-3.5(100)",
-            "espnbet:-3.5(100)",
+            "espnbet:-3.5(-105)",
             "betonlineag:-3(-115)",
             "betrivers:-3(-117)",
-            "bovada:-3(-117)",
-            "draftkings:-3(-115)",
-            "betmgm:-3(-115)"
+            "bovada:-3.5(-103)",
+            "draftkings:-3(-118)",
+            "betmgm:-3(-118)"
           ]
         }
       },
       "total": {
-        "consensus": 59.5,
+        "consensus": 60,
         "best_over": {
           "point": 57.5,
           "book": "betrivers",
@@ -563,22 +540,22 @@
         },
         "best_under": {
           "point": 60.5,
-          "book": "betmgm",
-          "price": -110
+          "book": "espnbet",
+          "price": -115
         },
         "all": [
           "fanduel:59.5",
-          "espnbet:59.5",
+          "espnbet:60.5",
           "betonlineag:60",
           "betrivers:57.5",
           "bovada:60",
-          "draftkings:59.5",
+          "draftkings:60.5",
           "betmgm:60.5"
         ]
       },
       "moneyline": {
         "Houston Cougars": {
-          "consensus": 138,
+          "consensus": 140,
           "best_price": 145,
           "best_book": "betonlineag"
         },
@@ -721,14 +698,14 @@
       },
       "moneyline": {
         "Kentucky Wildcats": {
-          "consensus": -160,
+          "consensus": -162,
           "best_price": -156,
           "best_book": "fanduel"
         },
         "Penn State Nittany Lions": {
           "consensus": 136,
           "best_price": 145,
-          "best_book": "bovada"
+          "best_book": "betonlineag"
         }
       }
     },
@@ -796,7 +773,7 @@
         "Miami Hurricanes": {
           "consensus": -118,
           "best_price": -115,
-          "best_book": "betonlineag"
+          "best_book": "betmgm"
         },
         "Utah Utes": {
           "consensus": -102,
@@ -941,11 +918,11 @@
       "moneyline": {
         "SMU Mustangs": {
           "consensus": 190,
-          "best_price": 200,
-          "best_book": "bovada"
+          "best_price": 201,
+          "best_book": "betonlineag"
         },
         "UCLA Bruins": {
-          "consensus": -235,
+          "consensus": -240,
           "best_price": -218,
           "best_book": "draftkings"
         }
@@ -961,12 +938,12 @@
         "Ole Miss Rebels": {
           "consensus": 1.5,
           "best_point": 1.5,
-          "best_book": "betmgm",
+          "best_book": "betonlineag",
           "best_price": -110,
           "all": [
             "fanduel:+1.5(-114)",
             "espnbet:+1.5(-120)",
-            "betonlineag:+0(101)",
+            "betonlineag:+1.5(-110)",
             "betrivers:+1.5(-115)",
             "draftkings:+1.5(-112)",
             "betmgm:+1.5(-110)"
@@ -974,13 +951,13 @@
         },
         "USC Trojans": {
           "consensus": -1.5,
-          "best_point": 0,
-          "best_book": "betonlineag",
-          "best_price": -121,
+          "best_point": -1.5,
+          "best_book": "espnbet",
+          "best_price": 100,
           "all": [
             "fanduel:-1.5(-106)",
             "espnbet:-1.5(100)",
-            "betonlineag:+0(-121)",
+            "betonlineag:-1.5(-110)",
             "betrivers:-1.5(-108)",
             "draftkings:-1.5(-108)",
             "betmgm:-1.5(-108)"
@@ -1156,7 +1133,7 @@
       },
       "moneyline": {
         "Iowa Hawkeyes": {
-          "consensus": 310,
+          "consensus": 313,
           "best_price": 330,
           "best_book": "fanduel"
         },
